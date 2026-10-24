@@ -1,0 +1,34 @@
+---
+title: "General formatting components"
+description: "You spent a lot of time on your assignment. Make sure the formatting doesn't distract from all your hard work!"
+categories: [general use, assignments]
+---
+
+## Annotations
+
+Annotations are crucial components of code. Annotations are the tool for explaining the code in plain language that is more easily interpretable than code itself. Annotations should be abundant throughout your code!
+
+You will only receive full marks for annotations if you have meaningful comments for:  
+
+- each line of visualization code and/or ggplot geom/theme call (not needed for each argument, though good to have)  
+- each function in any piping operations  
+- set up code to denote where packages and/or data are read in  
+- each argument of a test call (e.g. `var.test()`, `t.test()`)  
+
+## Readability
+
+Document readability is important for the presentation of your work. You may have put in a lot of effort, but it's difficult to see your hard work when your document is disorganized, has extraneous components, or is otherwise messy. 
+
+You will only receive full marks for readability if:  
+
+- all messages/warnings are hidden  
+- all code is contained in code chunks (double check line breaks in comments once you render your document)  
+- all text is where it’s supposed to be (all components like headers, main text, superscripts/subscripts, etc. show up correctly)  
+- code includes carriage returns, spaces, etc. to make pipe operations and arguments clear  
+- code includes consistent spacing and indents
+
+## Double checking formatting components
+
+Team up with someone in the class and _trade computers_. Look at each others' homework documents and give each other tips for how to improve the annotations or readability. 
+
+

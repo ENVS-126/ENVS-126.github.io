@@ -24,9 +24,9 @@ If you think you might use any AI tools (e.g. Copilot, ChatGPT, Claude), read th
 
 ### Task 2. Set up your folders and `.Rproj` file
 
-#### a. Create a new folder for this homework assignment within your `ENVS-193DS` folder.
+#### a. Create a new folder for this homework assignment within your `ENVS-126` folder.
 
-Within the `ENVS-193DS` folder you set up, create a _new_ folder for Homework 1. Name it whatever you want (a logical name could be `homework-01`).  
+Within the `ENVS-126` folder you set up, create a _new_ folder for Homework 1. Name it whatever you want (a logical name could be `homework-01`).  
 
 #### b. Download the files from Canvas
 
@@ -60,29 +60,39 @@ library(tidyverse)
 glaciers <- read_csv("glacial_volume_loss_copy.csv")
 ```
 
-
-### Task 4. Read about metadata from NOAA's National Centers for Environmental Information
-
-Read the overview page on metadata [here](https://www.ncei.noaa.gov/resources/metadata) to understand what metadata is.  
-
-Then, click through to the "Introduction to Metadata" page (under "Learn") and read the questions that you should be able to answer with metadata.  
-
-#### You are now ready to start your homework!
+[You are now ready to start your homework!]{style="color: #D95204;"}
 
 ## Part 2. Problems, code, and figures
 
 ### Problem 1. Measures of central tendency and data spread
 
-Snout-to-vent length (SVL, measured in mm) is a common characteristic to measure to characterize frog size. You measure the SVL for 7 Baja California treefrogs (_Pseudacris hypochondriaca_):
+House Sparrows (_Passer domesticus_) have a wide range of clutch sizes, measured as number of eggs per group. You survey nesting House Sparrows one spring and find the following clutch sizes:
 
 $$
-36, 33, 32, 28, 36, 31, 33
+1, 3, 5, 2, 2, 4
 $$
 
-  a. In one sentence, categorize this data set: what type of data did you collect, and why is it that type?  
-  b. Calculate the sample mean, showing your work with annotated code. In writing, express your answer with the correct units and round to the nearest whole number.
-  c. Calculate the sample variance, showing your work with annotated code. In writing, express your answer with the correct units and round to the nearest whole number.
-  d. Calculate the sample standard deviation, showing your work with annotated code. In writing, express your answer with the correct units and round to the nearest whole number. 
+#### a. Categorize the data set.
+
+In one sentence: what type of data did you collect, and why is it that type? Be specific about the values presented in this scenario.
+
+#### b. Calculate the sample mean.
+
+Show all your code and its output.
+
+Express your final answer in _writing_ rounded to one decimal place with the correct units.
+
+#### c. Calculate the sample variance.
+
+Show all your code and its output.
+
+Express your final answer in _writing_ rounded to one decimal place with the correct units.
+
+#### d. Calculate the sample standard deviation.
+
+Show all your code and its output.
+
+Express your final answer in _writing_ rounded to one decimal place with the correct units.
 
 ### Problem 2. Visualizing data
 
@@ -90,45 +100,61 @@ In this problem, you’ll work with data collected by the National Snow and Ice 
 
 Before you start this problem, read about the data [here](http://dx.doi.org/10.7265/N52N506F). 
 
-Questions:  
+#### a. Comparing files
 
-a. Open up the two data files (`glacial_volume_loss_copy.csv` and `glacial_volume_loss.csv`) in Excel (or another program, if you use something different). Look at the files side-by-side. In one sentence, explain how the data files are different.   
+Open up the two data files (`glacial_volume_loss_copy.csv` and `glacial_volume_loss.csv`) in Excel (or another program, if you use something different). Look at the files side-by-side. 
 
-b. Using the "Introduction to Metadata" information from Task 3, choose **one** question from the examples for "Who", "What", "Why", "Where", "When" and "How". For example, there are 5 examples under "How"; you should choose _one_ of those examples to address.  
+In one sentence, explain how the data files are different.   
 
-Answer the questions you chose using the information in the User Guide on the [data page](http://dx.doi.org/10.7265/N52N506F).  
-
-Each response should have the "question" (who, what, why, where, when, how), the example ("Who collected and processed the data?"), and your response. Format each as:  
-
-- Who: Who collected and processed the data? [insert response here]  
-- What: What are the data about? [insert response here]  
-- Why: Why were the data collected? [insert response here]  
-- Where: Where are the data located? [insert response here]  
-
-and so on. You should have _one_ response for each question and example.
-
-:::{.callout-tip title="Choose the examples that are most relevant to the dataset!" collapse="true"}
-Not all the examples from Task 3 will be relevant to this dataset. Read the examples and choose the most relevant ones based on what you learn about the dataset from the metadata and the user guide from the National Snow and Ice Data Center.
-:::
-
-:::{.callout-tip title="Before you start parts c and d" collapse="true"}
-On paper, sketch out the axes for the histogram and the scatterplot. Label the axes, and write down the columns in the data frame you will need to use to make the figures. Draw the bars of the histogram and the points of the scatterplot.  
+:::{.callout-tip title="Before you start the rest of this problem" collapse="true"}
+On paper, sketch out the axes for the histogram and the timeseries plot. Label the axes, and write down the columns in the data frame you will need to use to make the figures. Draw the bars of the histogram and the points of the timeseries.  
 
 By doing this before you code up your figure, you'll be able to gain some intuition for what your figure should look like. You can then check your work against what you thought based on your drawing.
 :::  
 
-c. Create a histogram of annual sea level rise using `ggplot()`. Make sure you:  
+#### b. Create a histogram.
 
-- label the x- and y-axes  
-- choose the correct number of bins  
-- use a different fill from the default and make the borders of the columns black  
-- use a different `ggplot` theme from the default  
+Create a histogram of Arctic volume loss (in km^3^/year) using `ggplot()`. Make sure you make your figure **clear and interpretable.** This includes:
 
-d. Create a timeseries plot with points and a line representing cumulative sea level rise through time using `ggplot()`. Make sure you:      
+- labelling the x- and y-axes (with correctly formatted units)
+- choosing the correct number of bins using the Rice Rule
 
-- label the x- and y-axes  
-- choose a different color from the default for the points and line    
-- use a different `ggplot` theme from the default  
+Additionally, improve the aesthetics of the plot from the default settings. This includes:
+
+- using a different fill from the default
+- making the column borders black
+- using a different `ggplot` theme from the default (make sure the theme has actually changed in the output!)
+
+:::{.callout-tip title="Not sure how to add superscripts in `ggplot`?"}
+Google! Chances are that anything you want to do in code, someone else has already done - and shared a resource openly to help others. 
+
+There are lots of ways to make superscripts appear nicely in `ggplot` figures - [this is one of them](https://ggplot2.tidyverse.org/articles/faq-axes.html#how-can-i-add-superscripts-and-subscripts-to-axis-labels), explained by the developers of the `ggplot2` package.
+:::
+
+#### c. Interpret the values.
+
+In 1-2 sentences, explain how negative and positive numbers differ for Arctic glacial volume loss. In other words, what does a volume loss of -42.90 km^3^/year mean, and how is this different from a volume loss of 9.84 km^3^/year?
+
+#### d. Compare metrics of central tendency.
+
+Calculate mean and median Arctic glacial volume loss. Show the code and its output.
+
+In 1-2 sentences, explain whether the mean or median is a better metric of central tendency of Arctic glacial volume loss in this data set. _Be specific_ by comparing the figure you made in part b with the values you calculate here.
+
+#### e. Create a timeseries plot.
+
+Create a timeseries plot with points and a line representing cumulative sea level rise through time using `ggplot()`. Make sure you make your figure **clear and interpretable.** This includes:
+
+- labelling the x- and y-axes (with correctly formatted units)
+
+Additionally, improve the aesthetics of the plot from the default settings. This includes:
+
+- using different colors from the default
+- using a different `ggplot` theme from the default (make sure the theme has actually changed in the output!)
+
+#### f. Interpret the figure.
+
+In 1-2 sentences, describe general trends in cumulative sea level rise through time. _Be specific_ by using visual components of the figure you created in part e.
 
 ### Problem 3. Personal data
 
@@ -218,9 +244,7 @@ a. For each paper, read the Abstract to get a general sense of what the paper is
     - logistic regression OR binomial model
     
 b. Once you’ve verified that your paper includes at least one of the above listed terms, find the [digital object identifier (DOI)](https://www.doi.org/the-identifier/what-is-a-doi/), which is a unique identifier in the form of a URL for a paper. You will know it is a DOI if it has **doi.org** somewhere in the URL.  
-c. Once you find the DOI for your paper, add it to the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSc4WyePJQsp5yR3s3y8jOuimmrDOQD8OAhzL7Y246MuKTt-KQ/viewform?usp=publish-editor). Repeat this for all three papers.   
-
-d. In your homework document, list the papers in **alphabetical order by author last name**.   
+c. In your homework document, list the papers in **alphabetical order by author last name**.   
 
 Your citations should take the form:  
 Last name, first name, et al. Year. “Paper title.” _Journal title_ volume:issue. DOI.   
@@ -234,39 +258,33 @@ Sanford, E., et al. 2019. “Widespread shifts in the coastal biota of northern 
 
 Your assignment should:
 
-- [ ] include your name, the title, and thes date   
+- [ ] include your name, the title, and the date   
 - [ ] include all code with annotations (see "General formatting components" for details)   
 - [ ] be organized and readable (see "General formatting components" for details)     
 - [ ] be a rendered PDF (_not_ a .docx or .html converted to a PDF) 
 
-Your responses should include:  
+To qualify for revision, your assignment must include:  
 
-- [ ] work and written responses for Problem 1  
-- [ ] written responses, annotated code, and figure outputs for Problem 2    
-- [ ] written responses for Problem 3  
-- [ ] written responses (3 paper citations) for Problem 4d  
+- [ ] written response to problem 1a
+- [ ] annotated code, its output, and written response for problem 1b
+- [ ] annotated code, its output, and written response for problem 1c
+- [ ] annotated code, its output, and written response for problem 1d
+- [ ] written response to problem 2a
+- [ ] annotated code and its output for problem 2b
+- [ ] written response to problem 2c
+- [ ] annotated code, its output, and written response to problem 2d
+- [ ] annotated code and its output for problem 2e
+- [ ] written response to problem 2f
+- [ ] written response to problem 3a-i
+- [ ] written responses (3 paper citations) for Problem 4c
 
-Additionally, you should:  
+See the **rubric on Canvas** to see the component breakdown in more detail.
 
-- [ ] paste 3 DOIs for the papers you’re interested in in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSf7DYvu5BSmCSsB-XOBEYO3EKr9p_36yMGuhknF7PqT-HQz4w/viewform?usp=publish-editor)  
+See the [formatting resource](INSERT LINK HERE) to understand how the general formatting component of the rubric will be evaluated.
 
-Lastly, check out the **rubric on Canvas** to see the component breakdown in more detail.
+Additionally, you should have:  
 
-## General formatting components
-
-You will only receive full marks for annotations if you have:  
-
-- meaningful comments on each line of visualization code and/or ggplot geom/theme call (not needed for each argument, though good to have)  
-- meaningful comments on each function in any piping operations  
-- meaningful comments in set up code to denote where packages and/or data are read in
-
-You will only receive full marks for readability if:  
-
-- all messages/warnings are hidden  
-- all code is contained in code chunks (double check line breaks in comments once you render your document)  
-- all text is where it’s supposed to be (all components like headers, main text, superscripts/subscripts, etc. show up correctly)  
-- code includes carriage returns, spaces, etc. to make pipe operations and arguments clear  
-- code includes consistent spacing and indents
+- [ ] submitted your [Generative AI Statement of Use](https://docs.google.com/forms/d/e/1FAIpQLScjIbqlNTatolSD_icPkfu35USGux-IpzWq-bMzCebg2L7PZg/viewform?usp=dialog) **by Thursday 30 April at 11:59 PM**  
 
 ## Frequently Asked Questions
 
@@ -277,11 +295,3 @@ Run `quarto install tinytex` in the Terminal (the tab _next_ to the Console in R
 ### I don't know how to insert an image into a Quarto document. How do I do that?
 
 Here is a [resource for Quarto](https://quarto.org/docs/authoring/figures.html).  
-
-### Where is the feedback for problem 4?
-
-It is in the [google sheet](https://docs.google.com/spreadsheets/d/1-4Ah0VnZSdiS-f0Gkt-t5u-8TFGXM_PyXNaCbJdl7UE/edit?usp=sharing).
-
-:::{.column-margin}
-edited 2026-04-16: new link to google sheet
-:::

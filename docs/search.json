@@ -4,7 +4,7 @@
     "href": "resources.html",
     "title": "Resources",
     "section": "",
-    "text": "Order By\n       Default\n         \n          Title\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\nTitle\n\n\nDescription\n\n\n\n\n\n\nGuidelines and policies on using AI\n\n\nOpenness about using AI is good, actually!\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n       Default\n         \n          Title\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\nTitle\n\n\nDescription\n\n\n\n\n\n\nGeneral formatting components\n\n\nYou spent a lot of time on your assignment. Make sure the formatting doesn’t distract from all your hard work!\n\n\n\n\nGuidelines and policies on using AI\n\n\nOpenness about using AI is good, actually!\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -12,13 +12,6 @@
     "title": "Advanced Statistics for Environmental Studies",
     "section": "",
     "text": "Winter 2027\nThis is CURRENTLY IN DEVELOPMENT"
-  },
-  {
-    "objectID": "assignments.html",
-    "href": "assignments.html",
-    "title": "Assignments",
-    "section": "",
-    "text": "Title\n\n\nDue date\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "resources/genAI.html",
@@ -82,6 +75,41 @@
     "title": "Guidelines and policies on using AI",
     "section": "I’m troubled about AI use, because of the environmental impacts, disadvantages, brain deterioration, etc. What do I do?",
     "text": "I’m troubled about AI use, because of the environmental impacts, disadvantages, brain deterioration, etc. What do I do?\nAgain, talk to An or Allison! We are here to help navigate this new landscape, and figure out a plan that works for you, whether that’s sparingly using AI, not using it at all and relying on other resources, etc."
+  },
+  {
+    "objectID": "assignments.html",
+    "href": "assignments.html",
+    "title": "Assignments",
+    "section": "",
+    "text": "Title\n\n\nDue date\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "resources/formatting.html",
+    "href": "resources/formatting.html",
+    "title": "General formatting components",
+    "section": "",
+    "text": "Annotations are crucial components of code. Annotations are the tool for explaining the code in plain language that is more easily interpretable than code itself. Annotations should be abundant throughout your code!\nYou will only receive full marks for annotations if you have meaningful comments for:\n\neach line of visualization code and/or ggplot geom/theme call (not needed for each argument, though good to have)\n\neach function in any piping operations\n\nset up code to denote where packages and/or data are read in\n\neach argument of a test call (e.g. var.test(), t.test())"
+  },
+  {
+    "objectID": "resources/formatting.html#annotations",
+    "href": "resources/formatting.html#annotations",
+    "title": "General formatting components",
+    "section": "",
+    "text": "Annotations are crucial components of code. Annotations are the tool for explaining the code in plain language that is more easily interpretable than code itself. Annotations should be abundant throughout your code!\nYou will only receive full marks for annotations if you have meaningful comments for:\n\neach line of visualization code and/or ggplot geom/theme call (not needed for each argument, though good to have)\n\neach function in any piping operations\n\nset up code to denote where packages and/or data are read in\n\neach argument of a test call (e.g. var.test(), t.test())"
+  },
+  {
+    "objectID": "resources/formatting.html#readability",
+    "href": "resources/formatting.html#readability",
+    "title": "General formatting components",
+    "section": "Readability",
+    "text": "Readability\nDocument readability is important for the presentation of your work. You may have put in a lot of effort, but it’s difficult to see your hard work when your document is disorganized, has extraneous components, or is otherwise messy.\nYou will only receive full marks for readability if:\n\nall messages/warnings are hidden\n\nall code is contained in code chunks (double check line breaks in comments once you render your document)\n\nall text is where it’s supposed to be (all components like headers, main text, superscripts/subscripts, etc. show up correctly)\n\ncode includes carriage returns, spaces, etc. to make pipe operations and arguments clear\n\ncode includes consistent spacing and indents"
+  },
+  {
+    "objectID": "resources/formatting.html#double-checking-formatting-components",
+    "href": "resources/formatting.html#double-checking-formatting-components",
+    "title": "General formatting components",
+    "section": "Double checking formatting components",
+    "text": "Double checking formatting components\nTeam up with someone in the class and trade computers. Look at each others’ homework documents and give each other tips for how to improve the annotations or readability."
   },
   {
     "objectID": "about.html",
