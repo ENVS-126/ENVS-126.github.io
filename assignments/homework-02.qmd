@@ -2,13 +2,13 @@
 title: "Homework 2"
 editor: source
 published-title: "Due date"
-date: 2026-04-16
+date: 2027-02-04
 date-modified: last-modified
 categories: [homework]
 draft: true
 ---
 
-[Due on Thursday 30 April (week 5) at 11:59 PM]{style="color: #79ACBD; font-size: 24px;"}
+[Due on Thursday 4 February (week 5) at 11:59 PM]{style="color: #79ACBD; font-size: 24px;"}
 
 Read the instructions carefully and double check that you have everything on the checklist.
 
@@ -64,19 +64,33 @@ Include the code to to this at the top of the template. You will want to do this
 
 ## Part 2. Problems
 
-### Problem 1. Raptors at the bird refuge
+### Problem 1. Turkey Vultures at the bird refuge
 
-You're working to monitor bird species at the local bird refuge to understand how different species use the habitat. You conduct monthly surveys at the refuge to count Red-tailed Hawks and collect this data:
+You're working to monitor bird species at the local bird refuge to understand how different species use the habitat. You conduct monthly surveys at the refuge to count Turkey Vultures and collect this data:
 
 $$
-1, 3, 2, 0, 1, 1, 3, 2, 0, 0, 1, 1
+5, 7, 1, 3, 8, 2, 9, 0, 0, 1
 $$
 
-a. What kind of data did you collect, and why? Explain in 1-2 sentences.    
+#### a. Data type
 
-b. What is a better description of the spread in Red-tailed Hawk count: standard deviation or standard error? Explain why in 1 sentence. Calculate the metric of your choice, showing your annotated code and its output. Round your final answer to 1 decimal point, and include the correct units.    
+What kind of data did you collect, and why? Explain in 1-2 sentences.    
 
-c. What is a better description of the precision in Red-tailed Hawk count: standard deviation or standard error? Explain why in 1 sentence. Calculate the metric of your choice, showing your annotated code and its output. Round your final answer to 1 decimal point, and include the correct units.    
+#### b. Metrics of spread
+
+What is a better description of the **spread** in Turkey Vulture count: standard deviation or standard error? Explain why in 1 sentence. 
+
+Calculate the metric of your choice, showing your annotated code and its output. 
+
+Express your final answer in _writing_ rounded to one decimal place with the correct units.
+
+#### c. Metrics of precision
+
+What is a better description of the **precision** in Turkey Vulture count: standard deviation or standard error? Explain why in 1 sentence. 
+
+Calculate the metric of your choice, showing your annotated code and its output. 
+
+Express your final answer in _writing_ rounded to one decimal place with the correct units. 
 
 ### Problem 2. Urchin gonad weights
 
@@ -84,11 +98,9 @@ The red sea urchin (_Mesocentrotus franciscanus_) fishery is a major part of Cal
 
 In this problem, you will visualize and analyze data to answer the question: **does consumption of nutrient-enriched seaweed lead to increases in urchin gonad weight?** 
 
-a. Create a new object called `urchins_clean` to clean and wrangle the data. In no particular order:    
+#### a. Clean the data
 
-:::{.column-margin}
-edited 2026-04-24 to include new function to remove missing values
-:::
+Create a new object called `urchins_clean` to clean and wrangle the data. In no particular order:    
 
 - clean the column names so that only lower case letters and underscores are used
 - remove all missing values for gonad weight using `drop_na()`
@@ -109,47 +121,86 @@ If you are piping `slice_sample()` into your cleaning and wrangling code, you ar
 Use `slice_sample()` to _display_ rows, as in: show 10 random rows from `urchins_clean`, but use the entire `urchins_clean` data frame for downstream visualization and analyses.
 :::  
 
-b. Create a new object called `urchins_summary` to calculate the following values for both experimental treatments: mean gonad weight, the number of observations, and the standard deviation.  
+#### b. Summarize the data
+
+Create a new object called `urchins_summary` to calculate the following values for both experimental treatments: mean gonad weight, the number of observations, and the standard deviation.  
 
 Display the `urchins_summary` data frame.  
 
-c. Create a plot showing mean urchin gonad weight and standard deviation, along with the underlying data (i.e. the raw observations) jittered horizontally (not vertically). Use an approach from class. Additionally:  
+#### c. Create a plot
 
-    - color by site and change the colors from the default
-    - use a ggplot theme that is not the default
-    - make sure the legend is not showing
-    - label the x- and y-axes with units as appropriate
+Visualize mean urchin gonad weight and standard deviation, along with the underlying data (i.e. the raw observations) jittered horizontally (not vertically). Use an approach from class. 
 
-d. In one sentence, write your hypotheses to answer the question: **does consumption of nutrient-enriched seaweed lead to increases in urchin gonad weight?** in _statistical terms_. Make sure you have a _null_ and _alternative_ hypothesis.  
+Make sure your figure is **clear and interpretable.** This includes:
 
-e. Using the `urchins_clean` object, make a QQ plot. Make sure there are two panels for each treatment. You do not need to label the x and y-axes.  
+- labelling the x- and y-axes (with correctly formatted units)
+- removing the legend (because it is providing redundant information in this case)
 
-f. In one sentence, describe whether the variable of interest is normally distributed or not. Use visual components (e.g. shape) of the QQ plot you made to justify your characterization of the variable.  
+Additionally, improve the aesthetics of the plot from the default settings. This includes:
 
-g. Check your variances with both a "gut check" and a statistical check. Show your annotated code and output.  
+- coloring geometries by site
+- using different colors from the default
+- using a different `ggplot` theme from the default (make sure the theme has actually changed in the output!)
 
-h. Do a t-test using `t.test()`. Show your annotated code and output.     
+#### d. Write a hypothesis.
+
+In one sentence, write your hypotheses to answer the question: **does consumption of nutrient-enriched seaweed lead to increases in urchin gonad weight?** in _statistical terms_. Make sure you have a _null_ and _alternative_ hypothesis.  
+
+#### e. Visual checks of normality
+
+Using the `urchins_clean` object, make a QQ plot. 
+
+Make sure there are two panels for each treatment. 
+
+You do not need to label the x and y-axes.  
+
+#### f. Make a decision about normality
+
+In one sentence, describe whether the variable of interest is normally distributed or not. 
+
+_Be specific_ by using visual components (e.g. shape) of the QQ plot you made to justify your characterization of the variable.  
+
+#### g. Checks for equal variance
+
+Check your variances with both a "gut check" and a statistical check. 
+
+Show your annotated code and output.  
+
+#### h. Code an analysis
+
+Do a t-test using `t.test()`. Show your annotated code and output.     
 
 :::{.callout-tip title="t-test arguments" collapse=true}
 Double check your arguments to make sure you’re running the right test.
 :::
-    
-i. In one sentence each, describe:  
 
-    - Why a t-test would have been appropriate for testing your hypothesis in part d   
-    - How you evaluated normality and homogeneity of variance
-    - What t-test you decided to do based on your assessment of variance
-    
-j. Calculate an appropriate effect size. Show your annotated code and output.
-    
-k. Describe the results in 1-2 full sentences _in your own words_. In your statistical summary, make sure to information about:  
+#### i. Explain your reasoning
+
+In one sentence each, describe:  
+
+- Why a t-test would have been appropriate for testing your hypothesis in part d   
+- How you evaluated normality
+- How you evaluated homogeneity of variance
+- What t-test you decided to do based on your assessment of variance
+
+#### j. Calculate an effect size
+
+Calculate the appropriate effect size. 
+
+Show your annotated code and output.
+
+#### k. Communicate about your results
+
+Describe the results in 1-2 full sentences _in your own words_. 
+
+In your statistical summary, make sure to information about:  
 
     - the sample size and sample means
     - how you did your analysis
     - all that went into making your decision about your hypothesis
     - the effect size
     
-Round any numbers with decimals to two decimal points. 
+Round any numbers with decimals to two decimal points as needed. 
     
 :::{.callout-tip title="Do _not_ simply list each component!" collapse=true}
 You will be graded on how you synthesize information and the logic with which you integrate statistical components with interpretation. See lecture notes for an example of how to summarize the results of a statistical test.
@@ -159,25 +210,45 @@ You will be graded on how you synthesize information and the logic with which yo
 
 By now, you have some observations on your data sheet for your personal data. Even though it's early on in your data collection, it's a good idea to practice good **data management**. For this problem, you'll enter your data, read it into R, and create a visualization. If you get stuck at any step, you'll know there's something you need to fix.  
 
-a. Create a visualization with a _categorical_ predictor variable on the x-axis and your response variable on the y-axis. In your visualization, be sure to:  
+#### a. Visualize with a categorical predictor
 
-    - label your x- and y-axes with units as appropriate
-    - include a title summarizing the main message of your figure  
-    - use different colors from the `ggplot()` defaults  
-    - use a different theme from the `ggplot()` default  
+Create a visualization with a _categorical_ predictor variable on the x-axis and your response variable on the y-axis. 
 
-b. Create a visualization with a _continuous_ or _discrete_ predictor variable on the x-axis and your response variable on the y-axis. In your visualization, be sure to:  
+Make sure your figure is **clear and interpretable.** This includes:
 
-    - label your x- and y-axes with units as appropriate  
-    - include a title summarizing the main message of your figure  
-    - use different colors from the `ggplot()` defaults  
-    - use a different theme from the `ggplot()` default  
+- labelling the x- and y-axes (with correctly formatted units)
+- removing the legend (because it is providing redundant information in this case)
+- adding a title summarizing the main message of your figure
 
-c. In 2-5 sentences, describe what insights - if any - you gained from your visualizations in parts a and b. Use specific components of the figures in your description of your insights. 
+Additionally, improve the aesthetics of the plot from the default settings. This includes:
 
-    Once you collect more data and update these figures, would these insights change? Again, use specific components of the figure that would change.  
+- coloring geometries by level in your categorical predictor
+- using different colors from the default
+- using a different `ggplot` theme from the default
 
-d. In 2-5 sentences, describe the process of getting your data from your spreadsheet into R. Did you encounter any challenges? If so, why do you think those challenges arose, and how did you fix them? If not, why do you think your system for collecting your data worked?    
+#### b. Visualize with a continuous or discrete predictor
+
+Create a visualization with a _continuous_ or _discrete_ predictor variable on the x-axis and your response variable on the y-axis.
+
+Make sure your figure is **clear and interpretable.** This includes:
+
+- labelling the x- and y-axes (with correctly formatted units)
+- adding a title summarizing the main message of your figure
+
+Additionally, improve the aesthetics of the plot from the default settings. This includes:
+
+- using different colors from the default
+- using a different `ggplot` theme from the default
+
+#### c. Interpret your visualization
+
+In 2-5 sentences, describe what insights - if any - you gained from your visualizations in parts a and b. Use specific components of the figures in your description of your insights. 
+
+Once you collect more data and update these figures, would these insights change? Again, use _specific components_ of the figure that would change.  
+
+#### d. Describe your data management process
+
+In 2-5 sentences, describe the process of getting your data from your spreadsheet into R. Did you encounter any challenges? If so, why do you think those challenges arose, and how did you fix them? If not, why do you think your system for collecting your data worked?    
 
 :::{.callout-tip title="Changing your data collection scheme" collapse=true}
 If you found that entering your data from your spreadsheet and getting it into the right format to be used in R was challenging, that's ok! This happens a lot with data collection. Feel free to change your data sheet so that you're collecting data in a way that makes your life easier as you're reading your data into R and using it. 
@@ -185,21 +256,32 @@ If you found that entering your data from your spreadsheet and getting it into t
 
 ### Problem 4. Statistical critique
 
-Check the [Google sheet](https://docs.google.com/spreadsheets/d/1-4Ah0VnZSdiS-f0Gkt-t5u-8TFGXM_PyXNaCbJdl7UE/edit?usp=sharing) and choose a paper to use for your critique based on An’s recommendations. Answer the following questions about the paper in 1-2 sentences each:  
+Choose a paper based on the recommendations you received from Homework 1. 
 
-a. Why were you interested in this paper?  
+Answer the following questions about the paper in 1-2 sentences each:  
 
-b. What questions/hypotheses are the authors addressing?  
+#### a. Describe your interests
 
-c. Choose _one_ test listed in Problem 4 from Homework 1 that is used in the paper. The statistical critique feedback comments will have a suggestion for the test you should focus on, if there are multiple.  
+Why were you interested in this paper?  
 
-    What is the name of the test you have selected? 
+#### b. Describe the focus of the paper
 
-    What is the response variable? What is the predictor variable?  
+What questions/hypotheses are the authors addressing?  
 
-d. How does this test address the main question(s) presented by the authors? For example, how would the authors interpret a "significant" result (p < 0.05)?   
+#### c. Identify the appropriate test
 
-e. Find the figure(s) and/or table(s) in the paper that are associated with the statistical tests from question (c). If there are multiple figures and tables relating to the statistical test, find the best one that demonstrates the relationship between the predictor and the response. Take a screenshot, and insert it into your document.  
+Choose _one_ test listed in Problem 4 from Homework 1 that is used in the paper. The statistical critique feedback comments will have a suggestion for the test you should focus on, if there are multiple.  
+
+- What is the name of the test you have selected? 
+- What is the response variable? What is the predictor variable?  
+
+#### d. Test interpretation
+
+How does the test you identified in part 4c address the main question(s) presented by the authors? For example, how would the authors interpret a "significant" result (p < 0.05)?   
+
+#### e. Table(s) or figure(s)
+
+Find the figure(s) and/or table(s) in the paper that are associated with the statistical tests from question 4c. If there are multiple figures and tables relating to the statistical test, find the best one that demonstrates the relationship between the predictor and the response. Take a screenshot, and insert it into your document.  
 
 :::{.callout-tip title="Make sure your screenshot is visible in your final document!" collapse="true"}
 If your screenshot for part e is not visible, part f will be given "partial marks".
@@ -211,9 +293,13 @@ First, check with An to make sure that's actually the case.
 If An verifies that indeed your paper does not include a figure or table that is related to the focal test, copy and paste the text that summarizes the test with a reference to the section (e.g. Results) and paragraph (e.g. paragraph 3) where that text can be found.
 :::
 
-f. If you have a figure: describe the x- and y-axes, and what the figure is supposed to show (i.e. what is the main message of the figure)? If you have a table, what are the rows and columns, what is in each cell of the table, and what is the table supposed to demonstrate?  
+#### f. Describe the table or figure
 
-    If you have text: what is your _own_ interpretation of the summarized results text? In other words, what have you learned about the biological system _specifically_ from the statistical results?
+If you have a figure: describe the x- and y-axes, and what the figure is supposed to show (i.e. what is the main message of the figure)? 
+
+If you have a table, what are the rows and columns, what is in each cell of the table, and what is the table supposed to demonstrate?  
+
+If you have text: what is your _own_ interpretation of the summarized results text? In other words, what have you learned about the biological system _specifically_ from the statistical results?
 
 ## Assignment checklist
 
@@ -263,6 +349,6 @@ Additionally, you should have:
 
 See the **rubric on Canvas** to see the component breakdown in more detail.
 
-Lastly, see the [formatting resource](INSERT LINK HERE) to understand how the general formatting component of the rubric will be evaluated.
+Lastly, see the [formatting resource](https://envs-126.github.io/resources/formatting.html) to understand how the general formatting component of the rubric will be evaluated.
 
 

@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-04-16">
+<meta name="dcterms.date" content="2027-01-21">
 
 <title>ENVS 126 - Homework 1</title>
 <style>
@@ -192,14 +192,14 @@ window.Quarto = {
       <div>
       <div class="quarto-title-meta-heading">Due date</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">April 16, 2026</p>
+        <p class="date">January 21, 2027</p>
       </div>
     </div>
     
       <div>
       <div class="quarto-title-meta-heading">Modified</div>
       <div class="quarto-title-meta-contents">
-        <p class="date-modified">October 23, 2026</p>
+        <p class="date-modified">December 16, 2026</p>
       </div>
     </div>
       
@@ -243,7 +243,7 @@ window.Quarto = {
 
 
 
-<p><span style="color: #D95204; font-size: 24px;">Due on INSERT WEEK 3 DATE HERE at 11:59 PM</span></p>
+<p><span style="color: #D95204; font-size: 24px;">Due on Thursday 21 January (week 3) at 11:59 PM</span></p>
 <p>Read these instructions before starting your homework and follow them carefully. See the end of this assignment for a checklist of components that your assignment must have at minimum to qualify for revision/resubmission. Only submit the items in that list, in the order requested.</p>
 <section id="part-1.-tasks" class="level2">
 <h2 class="anchored" data-anchor-id="part-1.-tasks">Part 1. Tasks</h2>
@@ -268,7 +268,8 @@ Note
 <h3 class="anchored" data-anchor-id="task-2.-set-up-your-folders-and-.rproj-file">Task 2. Set up your folders and <code>.Rproj</code> file</h3>
 <section id="a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder." class="level4">
 <h4 class="anchored" data-anchor-id="a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder.">a. Create a new folder for this homework assignment within your <code>ENVS-126</code> folder.</h4>
-<p>Within the <code>ENVS-126</code> folder you set up, create a <em>new</em> folder for Homework 1. Name it whatever you want (a logical name could be <code>homework-01</code>).</p>
+<p>In the <code>ENVS-126</code> folder you set up, create a <em>new</em> folder for Homework 1.</p>
+<p>Name it whatever you want (a logical name could be <code>homework-01</code>).</p>
 </section>
 <section id="b.-download-the-files-from-canvas" class="level4">
 <h4 class="anchored" data-anchor-id="b.-download-the-files-from-canvas">b. Download the files from Canvas</h4>
@@ -301,16 +302,16 @@ Note
 <div class="cell">
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>glaciers <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"glacial_volume_loss_copy.csv"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<p><span style="color: #D95204;">You are now ready to start your homework!</span></p>
+<p><span style="color: #D95204;">You are now ready to start your homework.</span></p>
 </section>
 </section>
 <section id="part-2.-problems-code-and-figures" class="level2">
 <h2 class="anchored" data-anchor-id="part-2.-problems-code-and-figures">Part 2. Problems, code, and figures</h2>
 <section id="problem-1.-measures-of-central-tendency-and-data-spread" class="level3">
 <h3 class="anchored" data-anchor-id="problem-1.-measures-of-central-tendency-and-data-spread">Problem 1. Measures of central tendency and data spread</h3>
-<p>House Sparrows (<em>Passer domesticus</em>) have a wide range of clutch sizes, measured as number of eggs per group. You survey nesting House Sparrows one spring and find the following clutch sizes:</p>
+<p>House Sparrows (<em>Passer domesticus</em>) have a wide range of clutch sizes, measured as number of eggs per laying. You survey nesting House Sparrows one spring and find the following clutch sizes from 7 nests:</p>
 <p><span class="math display">\[
-1, 3, 5, 2, 2, 4
+1, 3, 5, 2, 2, 4, 3
 \]</span></p>
 <section id="a.-categorize-the-data-set." class="level4">
 <h4 class="anchored" data-anchor-id="a.-categorize-the-data-set.">a. Categorize the data set.</h4>
@@ -360,7 +361,7 @@ Before you start the rest of this problem
 </section>
 <section id="b.-create-a-histogram." class="level4">
 <h4 class="anchored" data-anchor-id="b.-create-a-histogram.">b. Create a histogram.</h4>
-<p>Create a histogram of Arctic volume loss (in km<sup>3</sup>/year) using <code>ggplot()</code>. Make sure you make your figure <strong>clear and interpretable.</strong> This includes:</p>
+<p>Create a histogram of Arctic volume loss (in km<sup>3</sup>/year) using <code>ggplot()</code>. Make sure your figure is <strong>clear and interpretable.</strong> This includes:</p>
 <ul>
 <li>labelling the x- and y-axes (with correctly formatted units)</li>
 <li>choosing the correct number of bins using the Rice Rule</li>
@@ -388,7 +389,7 @@ Not sure how to add superscripts in <code>ggplot</code>?
 </section>
 <section id="c.-interpret-the-values." class="level4">
 <h4 class="anchored" data-anchor-id="c.-interpret-the-values.">c.&nbsp;Interpret the values.</h4>
-<p>In 1-2 sentences, explain how negative and positive numbers differ for Arctic glacial volume loss. In other words, what does a volume loss of -42.90 km<sup>3</sup>/year mean, and how is this different from a volume loss of 9.84 km<sup>3</sup>/year?</p>
+<p>In 1-2 sentences, explain the meaning of negative and positive numbers for Arctic glacial volume loss. In other words, what does a volume loss of -42.90 km<sup>3</sup>/year mean, and how is this different from a volume loss of 9.84 km<sup>3</sup>/year?</p>
 </section>
 <section id="d.-compare-metrics-of-central-tendency." class="level4">
 <h4 class="anchored" data-anchor-id="d.-compare-metrics-of-central-tendency.">d.&nbsp;Compare metrics of central tendency.</h4>
@@ -428,7 +429,7 @@ Not sure how to add superscripts in <code>ggplot</code>?
 <ol type="a">
 <li>articulate a question</li>
 <li>describe your response variable (i.e.&nbsp;your variable of interest) and its units</li>
-<li>describe your predictor variable and its units or levels</li>
+<li>describe a main predictor variable and its units or levels</li>
 <li>describe what variables you should measure or record that indicate the <em>time</em> of the observation (for example: date or time of day)</li>
 <li>describe 4 additional variables you think you should measure or record that could also influence your response variable and <em>what their effects might be</em></li>
 <li>describe what type of data all your variables are with units</li>
@@ -449,11 +450,11 @@ Need an example? Here’s An’s.
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>Question: Does my run length differ across types of run?<br>
+<li>Question: Does my time spent on creative activities vary between activity type?<br>
 </li>
 <li>My response variable is length of run, measured in miles.<br>
 </li>
-<li>My predictor variable is run type (road, trail, or mix).<br>
+<li>My main predictor variable is run type (road, trail, or mix).<br>
 </li>
 <li>I would record the date and time of day of each run.<br>
 </li>
@@ -493,6 +494,19 @@ Need an example? Here’s An’s.
 </div>
 </div>
 </div>
+<div class="callout callout-style-default callout-note callout-titled" title="Types of predictor variables">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Types of predictor variables
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>You should make sure that you have <em>at least</em> one categorical predictor and one continuous <em>or</em> discrete predictor.</p>
+</div>
+</div>
 <div class="callout callout-style-default callout-note callout-titled" title="Using ordinal scales">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -515,19 +529,16 @@ Using ordinal scales
 </div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled" title="When can I start collecting data?">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 When can I start collecting data?
 </div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>You will receive feedback on your ideas after you turn in your assignment. That means that <strong>you should be able to start collecting data by the end of week 4</strong>, if not sooner.</p>
-</div>
 </div>
 </div>
 </section>
@@ -558,8 +569,25 @@ When can I start collecting data?
 </ul></li>
 <li><p>Once you’ve verified that your paper includes at least one of the above listed terms, find the <a href="https://www.doi.org/the-identifier/what-is-a-doi/">digital object identifier (DOI)</a>, which is a unique identifier in the form of a URL for a paper. You will know it is a DOI if it has <strong>doi.org</strong> somewhere in the URL.<br>
 </p></li>
-<li><p>In your homework document, list the papers in <strong>alphabetical order by author last name</strong>.</p></li>
+<li><p>In your homework document, list the papers in <strong>alphabetical order by author last name</strong> with a full citation.</p></li>
 </ol>
+<div class="callout callout-style-default callout-note callout-titled" title="Why should I know how to write a citation?">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Why should I know how to write a citation?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Engaging with scientific literature means that you should know how to find a paper, book, article, or other source of information <em>and</em> know what information about that item you need to identify it. You can think of all the information in a citation as metadata, or information about that source of information.</p>
+<p>By writing out a full citation, you are demonstrating a) that you know what the relevant information about a source might be, b) that you know where to find that information, and c) that you know how to present it in a consistent format for someone else.</p>
+</div>
+</div>
+</div>
 <p>Your citations should take the form:<br>
 Last name, first name, et al.&nbsp;Year. “Paper title.” <em>Journal title</em> volume:issue. DOI.</p>
 <p>Example:</p>
@@ -594,7 +622,7 @@ Last name, first name, et al.&nbsp;Year. “Paper title.” <em>Journal title</e
 <li><label><input type="checkbox">written responses (3 paper citations) for Problem 4c</label></li>
 </ul>
 <p>See the <strong>rubric on Canvas</strong> to see the component breakdown in more detail.</p>
-<p>See the <a href="INSERT LINK HERE">formatting resource</a> to understand how the general formatting component of the rubric will be evaluated.</p>
+<p>See the <a href="https://envs-126.github.io/resources/formatting.html">formatting resource</a> to understand how the general formatting component of the rubric will be evaluated.</p>
 <p>Additionally, you should have:</p>
 <ul class="task-list">
 <li><label><input type="checkbox">submitted your <a href="https://docs.google.com/forms/d/e/1FAIpQLScjIbqlNTatolSD_icPkfu35USGux-IpzWq-bMzCebg2L7PZg/viewform?usp=dialog">Generative AI Statement of Use</a> <strong>by Thursday 30 April at 11:59 PM</strong></label></li>
@@ -1025,7 +1053,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
-<script>var lightboxQuarto = GLightbox({"openEffect":"zoom","descPosition":"bottom","closeEffect":"zoom","selector":".lightbox","loop":false});
+<script>var lightboxQuarto = GLightbox({"loop":false,"selector":".lightbox","closeEffect":"zoom","openEffect":"zoom","descPosition":"bottom"});
 window.onload = () => {
   lightboxQuarto.on('slide_before_load', (data) => {
     const { slideIndex, slideNode, slideConfig, player, trigger } = data;
