@@ -101,7 +101,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed">
+<body class="floating nav-fixed">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
@@ -138,7 +138,7 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+<header id="title-block-header" class="quarto-title-block default toc-left page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
       <h1 class="title">Homework 2</h1>
@@ -171,27 +171,77 @@ window.Quarto = {
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#part-1.-tasks" id="toc-part-1.-tasks" class="nav-link active" data-scroll-target="#part-1.-tasks">Part 1. Tasks</a>
-  <ul class="collapse">
-  <li><a href="#task-1.-set-up-your-folders-and-rproject." id="toc-task-1.-set-up-your-folders-and-rproject." class="nav-link" data-scroll-target="#task-1.-set-up-your-folders-and-rproject.">Task 1. Set up your folders and Rproject.</a></li>
-  <li><a href="#task-2.-enter-your-data-for-your-personal-data-project." id="toc-task-2.-enter-your-data-for-your-personal-data-project." class="nav-link" data-scroll-target="#task-2.-enter-your-data-for-your-personal-data-project.">Task 2. Enter your data for your personal data project.</a></li>
+  <ul>
+  <li><a href="#task-1.-set-up-your-folders-and-rproject." id="toc-task-1.-set-up-your-folders-and-rproject." class="nav-link" data-scroll-target="#task-1.-set-up-your-folders-and-rproject.">Task 1. Set up your folders and Rproject.</a>
+  <ul>
+  <li><a href="#a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder." id="toc-a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder." class="nav-link" data-scroll-target="#a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder.">a. Create a new folder for this homework assignment within your <code>ENVS-126</code> folder.</a></li>
+  <li><a href="#b.-download-the-files-from-canvas" id="toc-b.-download-the-files-from-canvas" class="nav-link" data-scroll-target="#b.-download-the-files-from-canvas">b. Download the files from Canvas</a></li>
+  <li><a href="#c.-create-an-rproject-for-this-homework-assignment" id="toc-c.-create-an-rproject-for-this-homework-assignment" class="nav-link" data-scroll-target="#c.-create-an-rproject-for-this-homework-assignment">c.&nbsp;Create an Rproject for this homework assignment</a></li>
+  <li><a href="#d.-at-the-top-of-your-document-insert-a-code-chunk.-write-code-to-load-in-the-packages-you-need." id="toc-d.-at-the-top-of-your-document-insert-a-code-chunk.-write-code-to-load-in-the-packages-you-need." class="nav-link" data-scroll-target="#d.-at-the-top-of-your-document-insert-a-code-chunk.-write-code-to-load-in-the-packages-you-need.">d.&nbsp;At the top of your document, insert a code chunk. Write code to load in the packages you need.</a></li>
+  <li><a href="#e.-store-the-data-as-an-object-called-urchins." id="toc-e.-store-the-data-as-an-object-called-urchins." class="nav-link" data-scroll-target="#e.-store-the-data-as-an-object-called-urchins.">e. Store the data as an object called <code>urchins</code>.</a></li>
+  </ul></li>
+  <li><a href="#task-2.-enter-your-data-for-your-personal-data-project." id="toc-task-2.-enter-your-data-for-your-personal-data-project." class="nav-link" data-scroll-target="#task-2.-enter-your-data-for-your-personal-data-project.">Task 2. Enter your data for your personal data project.</a>
+  <ul>
+  <li><a href="#a.-create-a-spreadsheet-to-enter-your-data." id="toc-a.-create-a-spreadsheet-to-enter-your-data." class="nav-link" data-scroll-target="#a.-create-a-spreadsheet-to-enter-your-data.">a. Create a spreadsheet to enter your data.</a></li>
+  <li><a href="#b.-create-the-columns-of-your-spreadsheet." id="toc-b.-create-the-columns-of-your-spreadsheet." class="nav-link" data-scroll-target="#b.-create-the-columns-of-your-spreadsheet.">b. Create the columns of your spreadsheet.</a></li>
+  <li><a href="#c.-enter-your-data." id="toc-c.-enter-your-data." class="nav-link" data-scroll-target="#c.-enter-your-data.">c.&nbsp;Enter your data.</a></li>
+  <li><a href="#d.-save-your-spreadsheet-as-a-.csv-file-in-your-homework-02-folder." id="toc-d.-save-your-spreadsheet-as-a-.csv-file-in-your-homework-02-folder." class="nav-link" data-scroll-target="#d.-save-your-spreadsheet-as-a-.csv-file-in-your-homework-02-folder.">d.&nbsp;Save your spreadsheet as a .csv file in your <code>homework-02</code> folder.</a></li>
+  <li><a href="#e.-read-your-data-into-r." id="toc-e.-read-your-data-into-r." class="nav-link" data-scroll-target="#e.-read-your-data-into-r.">e. Read your data into R.</a></li>
+  <li><a href="#you-are-now-ready-to-start-your-homework" id="toc-you-are-now-ready-to-start-your-homework" class="nav-link" data-scroll-target="#you-are-now-ready-to-start-your-homework">You are now ready to start your homework!</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#part-2.-problems" id="toc-part-2.-problems" class="nav-link" data-scroll-target="#part-2.-problems">Part 2. Problems</a>
-  <ul class="collapse">
-  <li><a href="#problem-1.-turkey-vultures-at-the-bird-refuge" id="toc-problem-1.-turkey-vultures-at-the-bird-refuge" class="nav-link" data-scroll-target="#problem-1.-turkey-vultures-at-the-bird-refuge">Problem 1. Turkey Vultures at the bird refuge</a></li>
-  <li><a href="#problem-2.-urchin-gonad-weights" id="toc-problem-2.-urchin-gonad-weights" class="nav-link" data-scroll-target="#problem-2.-urchin-gonad-weights">Problem 2. Urchin gonad weights</a></li>
-  <li><a href="#problem-3.-personal-data" id="toc-problem-3.-personal-data" class="nav-link" data-scroll-target="#problem-3.-personal-data">Problem 3. Personal data</a></li>
-  <li><a href="#problem-4.-statistical-critique" id="toc-problem-4.-statistical-critique" class="nav-link" data-scroll-target="#problem-4.-statistical-critique">Problem 4. Statistical critique</a></li>
+  <ul>
+  <li><a href="#problem-1.-turkey-vultures-at-the-bird-refuge" id="toc-problem-1.-turkey-vultures-at-the-bird-refuge" class="nav-link" data-scroll-target="#problem-1.-turkey-vultures-at-the-bird-refuge">Problem 1. Turkey Vultures at the bird refuge</a>
+  <ul>
+  <li><a href="#a.-data-type" id="toc-a.-data-type" class="nav-link" data-scroll-target="#a.-data-type">a. Data type</a></li>
+  <li><a href="#b.-metrics-of-spread" id="toc-b.-metrics-of-spread" class="nav-link" data-scroll-target="#b.-metrics-of-spread">b. Metrics of spread</a></li>
+  <li><a href="#c.-metrics-of-precision" id="toc-c.-metrics-of-precision" class="nav-link" data-scroll-target="#c.-metrics-of-precision">c.&nbsp;Metrics of precision</a></li>
+  </ul></li>
+  <li><a href="#problem-2.-urchin-gonad-weights" id="toc-problem-2.-urchin-gonad-weights" class="nav-link" data-scroll-target="#problem-2.-urchin-gonad-weights">Problem 2. Urchin gonad weights</a>
+  <ul>
+  <li><a href="#a.-clean-the-data" id="toc-a.-clean-the-data" class="nav-link" data-scroll-target="#a.-clean-the-data">a. Clean the data</a></li>
+  <li><a href="#b.-summarize-the-data" id="toc-b.-summarize-the-data" class="nav-link" data-scroll-target="#b.-summarize-the-data">b. Summarize the data</a></li>
+  <li><a href="#c.-create-a-plot" id="toc-c.-create-a-plot" class="nav-link" data-scroll-target="#c.-create-a-plot">c.&nbsp;Create a plot</a></li>
+  <li><a href="#d.-write-a-hypothesis." id="toc-d.-write-a-hypothesis." class="nav-link" data-scroll-target="#d.-write-a-hypothesis.">d.&nbsp;Write a hypothesis.</a></li>
+  <li><a href="#e.-visual-checks-of-normality" id="toc-e.-visual-checks-of-normality" class="nav-link" data-scroll-target="#e.-visual-checks-of-normality">e. Visual checks of normality</a></li>
+  <li><a href="#f.-make-a-decision-about-normality" id="toc-f.-make-a-decision-about-normality" class="nav-link" data-scroll-target="#f.-make-a-decision-about-normality">f.&nbsp;Make a decision about normality</a></li>
+  <li><a href="#g.-checks-for-equal-variance" id="toc-g.-checks-for-equal-variance" class="nav-link" data-scroll-target="#g.-checks-for-equal-variance">g. Checks for equal variance</a></li>
+  <li><a href="#h.-code-an-analysis" id="toc-h.-code-an-analysis" class="nav-link" data-scroll-target="#h.-code-an-analysis">h. Code an analysis</a></li>
+  <li><a href="#i.-explain-your-reasoning" id="toc-i.-explain-your-reasoning" class="nav-link" data-scroll-target="#i.-explain-your-reasoning">i. Explain your reasoning</a></li>
+  <li><a href="#j.-calculate-an-effect-size" id="toc-j.-calculate-an-effect-size" class="nav-link" data-scroll-target="#j.-calculate-an-effect-size">j. Calculate an effect size</a></li>
+  <li><a href="#k.-communicate-about-your-results" id="toc-k.-communicate-about-your-results" class="nav-link" data-scroll-target="#k.-communicate-about-your-results">k. Communicate about your results</a></li>
+  </ul></li>
+  <li><a href="#problem-3.-personal-data" id="toc-problem-3.-personal-data" class="nav-link" data-scroll-target="#problem-3.-personal-data">Problem 3. Personal data</a>
+  <ul>
+  <li><a href="#a.-visualize-with-a-categorical-predictor" id="toc-a.-visualize-with-a-categorical-predictor" class="nav-link" data-scroll-target="#a.-visualize-with-a-categorical-predictor">a. Visualize with a categorical predictor</a></li>
+  <li><a href="#b.-visualize-with-a-continuous-or-discrete-predictor" id="toc-b.-visualize-with-a-continuous-or-discrete-predictor" class="nav-link" data-scroll-target="#b.-visualize-with-a-continuous-or-discrete-predictor">b. Visualize with a continuous or discrete predictor</a></li>
+  <li><a href="#c.-interpret-your-visualization" id="toc-c.-interpret-your-visualization" class="nav-link" data-scroll-target="#c.-interpret-your-visualization">c.&nbsp;Interpret your visualization</a></li>
+  <li><a href="#d.-describe-your-data-management-process" id="toc-d.-describe-your-data-management-process" class="nav-link" data-scroll-target="#d.-describe-your-data-management-process">d.&nbsp;Describe your data management process</a></li>
+  </ul></li>
+  <li><a href="#problem-4.-statistical-critique" id="toc-problem-4.-statistical-critique" class="nav-link" data-scroll-target="#problem-4.-statistical-critique">Problem 4. Statistical critique</a>
+  <ul>
+  <li><a href="#a.-describe-your-interests" id="toc-a.-describe-your-interests" class="nav-link" data-scroll-target="#a.-describe-your-interests">a. Describe your interests</a></li>
+  <li><a href="#b.-describe-the-focus-of-the-paper" id="toc-b.-describe-the-focus-of-the-paper" class="nav-link" data-scroll-target="#b.-describe-the-focus-of-the-paper">b. Describe the focus of the paper</a></li>
+  <li><a href="#c.-identify-the-appropriate-test" id="toc-c.-identify-the-appropriate-test" class="nav-link" data-scroll-target="#c.-identify-the-appropriate-test">c.&nbsp;Identify the appropriate test</a></li>
+  <li><a href="#d.-test-interpretation" id="toc-d.-test-interpretation" class="nav-link" data-scroll-target="#d.-test-interpretation">d.&nbsp;Test interpretation</a></li>
+  <li><a href="#e.-tables-or-figures" id="toc-e.-tables-or-figures" class="nav-link" data-scroll-target="#e.-tables-or-figures">e. Table(s) or figure(s)</a></li>
+  <li><a href="#f.-describe-the-table-or-figure" id="toc-f.-describe-the-table-or-figure" class="nav-link" data-scroll-target="#f.-describe-the-table-or-figure">f.&nbsp;Describe the table or figure</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#assignment-checklist" id="toc-assignment-checklist" class="nav-link" data-scroll-target="#assignment-checklist">Assignment checklist</a></li>
   </ul>
 </nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     </div>
 <!-- main -->
 <main class="content quarto-banner-title-block" id="quarto-document-content">

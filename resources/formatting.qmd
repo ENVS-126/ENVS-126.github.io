@@ -4,9 +4,17 @@ description: "You spent a lot of time on your assignment. Make sure the formatti
 categories: [general use, assignments]
 ---
 
-## Annotations
+## Why should I care about these details?
 
-Annotations are crucial components of code. Annotations are the tool for explaining the code in plain language that is more easily interpretable than code itself. Annotations should be abundant throughout your code!
+Much of environmental data science - and data science more broadly in other fields - is centered around communication. This is why one of the learning goals for this class is to develop skills in communicating "about analysis choices, outcomes, and context in written, visual, and oral forms".
+
+Without skillful, clear, interpretable communication, your work loses its relevance to other people who would otherwise be able to assess and understand your work.
+
+In all assignments in this class, you will be evaluated on your ability to ensure the neatness and clarity of your work in code annotations and readability. 
+
+## Code annotations
+
+Code annotations are crucial components of code. Annotations are the tool for explaining the code in plain language that is more easily interpretable than code itself. Annotations should be abundant throughout your code!
 
 You will only receive full marks for annotations if you have meaningful comments for:  
 
@@ -29,6 +37,7 @@ You will only receive full marks for readability if:
 
 ## Double checking formatting components
 
-Team up with someone in the class and _trade computers_. Look at each others' homework documents and give each other tips for how to improve the annotations or readability. 
+**With peers in the class:** Team up with someone and _trade computers_. Look at each others' homework documents and give each other tips for how to improve the annotations or readability. 
 
+**With any member of the instructional team (An, Henderson, Sami, or Simran):** come with _directed_ questions about your formatting. We will decline requests to double check your assignment's formatting in its entirety.
 

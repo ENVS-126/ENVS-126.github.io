@@ -138,7 +138,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed">
+<body class="floating nav-fixed">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
@@ -175,7 +175,7 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+<header id="title-block-header" class="quarto-title-block default toc-left page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
       <h1 class="title">Homework 1</h1>
@@ -199,7 +199,7 @@ window.Quarto = {
       <div>
       <div class="quarto-title-meta-heading">Modified</div>
       <div class="quarto-title-meta-contents">
-        <p class="date-modified">December 16, 2026</p>
+        <p class="date-modified">December 17, 2026</p>
       </div>
     </div>
       
@@ -208,33 +208,72 @@ window.Quarto = {
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#part-1.-tasks" id="toc-part-1.-tasks" class="nav-link active" data-scroll-target="#part-1.-tasks">Part 1. Tasks</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#task-1.-read-the-class-guidelines-and-policies-on-using-ai" id="toc-task-1.-read-the-class-guidelines-and-policies-on-using-ai" class="nav-link" data-scroll-target="#task-1.-read-the-class-guidelines-and-policies-on-using-ai">Task 1. Read the class guidelines and policies on using AI</a></li>
-  <li><a href="#task-2.-set-up-your-folders-and-.rproj-file" id="toc-task-2.-set-up-your-folders-and-.rproj-file" class="nav-link" data-scroll-target="#task-2.-set-up-your-folders-and-.rproj-file">Task 2. Set up your folders and <code>.Rproj</code> file</a></li>
+  <li><a href="#task-2.-set-up-your-folders-and-.rproj-file" id="toc-task-2.-set-up-your-folders-and-.rproj-file" class="nav-link" data-scroll-target="#task-2.-set-up-your-folders-and-.rproj-file">Task 2. Set up your folders and <code>.Rproj</code> file</a>
+  <ul>
+  <li><a href="#a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder." id="toc-a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder." class="nav-link" data-scroll-target="#a.-create-a-new-folder-for-this-homework-assignment-within-your-envs-126-folder.">a. Create a new folder for this homework assignment within your <code>ENVS-126</code> folder.</a></li>
+  <li><a href="#b.-download-the-files-from-canvas" id="toc-b.-download-the-files-from-canvas" class="nav-link" data-scroll-target="#b.-download-the-files-from-canvas">b. Download the files from Canvas</a></li>
+  <li><a href="#c.-create-an-rproject-for-this-homework-assignment" id="toc-c.-create-an-rproject-for-this-homework-assignment" class="nav-link" data-scroll-target="#c.-create-an-rproject-for-this-homework-assignment">c.&nbsp;Create an Rproject for this homework assignment</a></li>
+  </ul></li>
   <li><a href="#task-3.-set-up-your-code." id="toc-task-3.-set-up-your-code." class="nav-link" data-scroll-target="#task-3.-set-up-your-code.">Task 3. Set up your code.</a></li>
   </ul></li>
   <li><a href="#part-2.-problems-code-and-figures" id="toc-part-2.-problems-code-and-figures" class="nav-link" data-scroll-target="#part-2.-problems-code-and-figures">Part 2. Problems, code, and figures</a>
-  <ul class="collapse">
-  <li><a href="#problem-1.-measures-of-central-tendency-and-data-spread" id="toc-problem-1.-measures-of-central-tendency-and-data-spread" class="nav-link" data-scroll-target="#problem-1.-measures-of-central-tendency-and-data-spread">Problem 1. Measures of central tendency and data spread</a></li>
-  <li><a href="#problem-2.-visualizing-data" id="toc-problem-2.-visualizing-data" class="nav-link" data-scroll-target="#problem-2.-visualizing-data">Problem 2. Visualizing data</a></li>
-  <li><a href="#problem-3.-personal-data" id="toc-problem-3.-personal-data" class="nav-link" data-scroll-target="#problem-3.-personal-data">Problem 3. Personal data</a></li>
-  <li><a href="#problem-4.-setting-up-statistical-critique" id="toc-problem-4.-setting-up-statistical-critique" class="nav-link" data-scroll-target="#problem-4.-setting-up-statistical-critique">Problem 4. Setting up statistical critique</a></li>
+  <ul>
+  <li><a href="#problem-1.-measures-of-central-tendency-and-data-spread" id="toc-problem-1.-measures-of-central-tendency-and-data-spread" class="nav-link" data-scroll-target="#problem-1.-measures-of-central-tendency-and-data-spread">Problem 1. Measures of central tendency and data spread</a>
+  <ul>
+  <li><a href="#a.-categorize-the-data-set." id="toc-a.-categorize-the-data-set." class="nav-link" data-scroll-target="#a.-categorize-the-data-set.">a. Categorize the data set.</a></li>
+  <li><a href="#b.-calculate-the-sample-mean." id="toc-b.-calculate-the-sample-mean." class="nav-link" data-scroll-target="#b.-calculate-the-sample-mean.">b. Calculate the sample mean.</a></li>
+  <li><a href="#c.-calculate-the-sample-variance." id="toc-c.-calculate-the-sample-variance." class="nav-link" data-scroll-target="#c.-calculate-the-sample-variance.">c.&nbsp;Calculate the sample variance.</a></li>
+  <li><a href="#d.-calculate-the-sample-standard-deviation." id="toc-d.-calculate-the-sample-standard-deviation." class="nav-link" data-scroll-target="#d.-calculate-the-sample-standard-deviation.">d.&nbsp;Calculate the sample standard deviation.</a></li>
+  </ul></li>
+  <li><a href="#problem-2.-visualizing-data" id="toc-problem-2.-visualizing-data" class="nav-link" data-scroll-target="#problem-2.-visualizing-data">Problem 2. Visualizing data</a>
+  <ul>
+  <li><a href="#a.-data-collection-curation-and-cleaning" id="toc-a.-data-collection-curation-and-cleaning" class="nav-link" data-scroll-target="#a.-data-collection-curation-and-cleaning">a. Data collection, curation, and cleaning</a></li>
+  <li><a href="#b.-interpret-the-values." id="toc-b.-interpret-the-values." class="nav-link" data-scroll-target="#b.-interpret-the-values.">b. Interpret the values.</a></li>
+  <li><a href="#c.-comparing-files" id="toc-c.-comparing-files" class="nav-link" data-scroll-target="#c.-comparing-files">c.&nbsp;Comparing files</a></li>
+  <li><a href="#d.-create-a-histogram." id="toc-d.-create-a-histogram." class="nav-link" data-scroll-target="#d.-create-a-histogram.">d.&nbsp;Create a histogram.</a></li>
+  <li><a href="#e.-compare-metrics-of-central-tendency." id="toc-e.-compare-metrics-of-central-tendency." class="nav-link" data-scroll-target="#e.-compare-metrics-of-central-tendency.">e. Compare metrics of central tendency.</a></li>
+  <li><a href="#f.-create-a-timeseries-plot." id="toc-f.-create-a-timeseries-plot." class="nav-link" data-scroll-target="#f.-create-a-timeseries-plot.">f.&nbsp;Create a timeseries plot.</a></li>
+  <li><a href="#g.-interpret-the-figure." id="toc-g.-interpret-the-figure." class="nav-link" data-scroll-target="#g.-interpret-the-figure.">g. Interpret the figure.</a></li>
+  </ul></li>
+  <li><a href="#problem-3.-personal-data" id="toc-problem-3.-personal-data" class="nav-link" data-scroll-target="#problem-3.-personal-data">Problem 3. Personal data</a>
+  <ul>
+  <li><a href="#a.-articulate-a-question." id="toc-a.-articulate-a-question." class="nav-link" data-scroll-target="#a.-articulate-a-question.">a. Articulate a question.</a></li>
+  <li><a href="#b.-describe-your-response-variable." id="toc-b.-describe-your-response-variable." class="nav-link" data-scroll-target="#b.-describe-your-response-variable.">b. Describe your response variable.</a></li>
+  <li><a href="#c.-describe-a-main-predictor-variable." id="toc-c.-describe-a-main-predictor-variable." class="nav-link" data-scroll-target="#c.-describe-a-main-predictor-variable.">c.&nbsp;Describe a main predictor variable.</a></li>
+  <li><a href="#d.-describe-4-additional-variables." id="toc-d.-describe-4-additional-variables." class="nav-link" data-scroll-target="#d.-describe-4-additional-variables.">d.&nbsp;Describe 4 additional variables.</a></li>
+  <li><a href="#e.-describe-the-sources-of-all-your-variables." id="toc-e.-describe-the-sources-of-all-your-variables." class="nav-link" data-scroll-target="#e.-describe-the-sources-of-all-your-variables.">e. Describe the sources of all your variables.</a></li>
+  <li><a href="#f.-describe-a-time-variable." id="toc-f.-describe-a-time-variable." class="nav-link" data-scroll-target="#f.-describe-a-time-variable.">f.&nbsp;Describe a time variable.</a></li>
+  <li><a href="#g.-describe-when-you-would-record-data." id="toc-g.-describe-when-you-would-record-data." class="nav-link" data-scroll-target="#g.-describe-when-you-would-record-data.">g. Describe when you would record data.</a></li>
+  <li><a href="#h.-design-a-data-sheet-with-some-example-data." id="toc-h.-design-a-data-sheet-with-some-example-data." class="nav-link" data-scroll-target="#h.-design-a-data-sheet-with-some-example-data.">h. Design a data sheet with some example data.</a></li>
+  </ul></li>
+  <li><a href="#problem-4.-setting-up-statistical-critique" id="toc-problem-4.-setting-up-statistical-critique" class="nav-link" data-scroll-target="#problem-4.-setting-up-statistical-critique">Problem 4. Setting up statistical critique</a>
+  <ul>
+  <li><a href="#a.-read-paper-abstracts-and-methods." id="toc-a.-read-paper-abstracts-and-methods." class="nav-link" data-scroll-target="#a.-read-paper-abstracts-and-methods.">a. Read paper abstracts and methods.</a></li>
+  <li><a href="#b.-find-the-digital-object-identifier-doi." id="toc-b.-find-the-digital-object-identifier-doi." class="nav-link" data-scroll-target="#b.-find-the-digital-object-identifier-doi.">b. Find the digital object identifier (DOI).</a></li>
+  <li><a href="#c.-provide-citations-for-your-paper." id="toc-c.-provide-citations-for-your-paper." class="nav-link" data-scroll-target="#c.-provide-citations-for-your-paper.">c.&nbsp;Provide citations for your paper.</a></li>
+  </ul></li>
   </ul></li>
   <li><a href="#assignment-checklist" id="toc-assignment-checklist" class="nav-link" data-scroll-target="#assignment-checklist">Assignment checklist</a></li>
+  <li><a href="#resources" id="toc-resources" class="nav-link" data-scroll-target="#resources">Resources</a></li>
   <li><a href="#frequently-asked-questions" id="toc-frequently-asked-questions" class="nav-link" data-scroll-target="#frequently-asked-questions">Frequently Asked Questions</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#im-having-trouble-rendering-to-pdf.-what-can-i-do" id="toc-im-having-trouble-rendering-to-pdf.-what-can-i-do" class="nav-link" data-scroll-target="#im-having-trouble-rendering-to-pdf.-what-can-i-do">I’m having trouble rendering to PDF. What can I do?</a></li>
   <li><a href="#i-dont-know-how-to-insert-an-image-into-a-quarto-document.-how-do-i-do-that" id="toc-i-dont-know-how-to-insert-an-image-into-a-quarto-document.-how-do-i-do-that" class="nav-link" data-scroll-target="#i-dont-know-how-to-insert-an-image-into-a-quarto-document.-how-do-i-do-that">I don’t know how to insert an image into a Quarto document. How do I do that?</a></li>
   </ul></li>
   </ul>
 </nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     </div>
 <!-- main -->
 <main class="content quarto-banner-title-block" id="quarto-document-content">
@@ -245,6 +284,8 @@ window.Quarto = {
 
 <p><span style="color: #D95204; font-size: 24px;">Due on Thursday 21 January (week 3) at 11:59 PM</span></p>
 <p>Read these instructions before starting your homework and follow them carefully. See the end of this assignment for a checklist of components that your assignment must have at minimum to qualify for revision/resubmission. Only submit the items in that list, in the order requested.</p>
+<p>When you submit your assignment, be sure to submit the <a href="https://docs.google.com/forms/d/e/1FAIpQLSdRXSnT7yo9Vs3Jq26OglrUDfYtJ3zRlwTwum_PerhySF0XTw/viewform?usp=publish-editor">Generative AI Statement of Use</a>.</p>
+<p><span style="color: #DE5943;">Assignments without a Generative AI Statement of Use submitted in the form will be marked as Missing with no opportunity to revise and resubmit.</span></p>
 <section id="part-1.-tasks" class="level2">
 <h2 class="anchored" data-anchor-id="part-1.-tasks">Part 1. Tasks</h2>
 <div class="callout callout-style-default callout-note callout-titled">
@@ -336,13 +377,43 @@ Note
 <section id="problem-2.-visualizing-data" class="level3">
 <h3 class="anchored" data-anchor-id="problem-2.-visualizing-data">Problem 2. Visualizing data</h3>
 <p>In this problem, you’ll work with data collected by the National Snow and Ice Data Center on glacial mass and sea level rise.</p>
-<p>Before you start this problem, read about the data <a href="http://dx.doi.org/10.7265/N52N506F">here</a>.</p>
-<section id="a.-comparing-files" class="level4">
-<h4 class="anchored" data-anchor-id="a.-comparing-files">a. Comparing files</h4>
+<p>The main page for the dataset is <a href="http://dx.doi.org/10.7265/N52N506F">here</a>.</p>
+<section id="a.-data-collection-curation-and-cleaning" class="level4">
+<h4 class="anchored" data-anchor-id="a.-data-collection-curation-and-cleaning">a. Data collection, curation, and cleaning</h4>
+<p>Most datasets in this database are accompanied by an “occasional paper”, which describes the dataset, the methods of collection, and other relevant information about the data. Find the occasional paper <a href="../data/assignments/homework-01/OP55_glaciers.pdf">here</a>.</p>
+<p>Answer the following questions in 1-3 sentences in your own words. <strong>Read the relevant sections in the occasional paper before answering these questions.</strong></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Definitions">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Definitions
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>For the purposes of this assignment, you can think of <strong>volume change</strong> as being the same as <strong>mass balance</strong>. See section 2.1.3 Definition of annual, and/or net mass balance for details describing why this is the case.</p>
+</div>
+</div>
+</div>
+<ul>
+<li>From the <strong>Introduction</strong>: what is the link between glaciers and climate?</li>
+<li>From section <strong>2.2.2 Errors</strong>: the authors describe errors “in theory” and errors “by value”. Describe the difference between these two types of errors, giving an example of each.</li>
+<li>From section <strong>2.6.1 Checking data quality</strong>: the authors describe how they worked to the best of their ability to ensure data accuracy. Choose <em>one</em> of the steps, and describe how this might minimize an error described in section 2.2.2. <em>Be specific</em> with the step and the type of error you are describing.</li>
+</ul>
+</section>
+<section id="b.-interpret-the-values." class="level4">
+<h4 class="anchored" data-anchor-id="b.-interpret-the-values.">b. Interpret the values.</h4>
+<p>In 1-2 sentences, interpret the negative and positive numbers for change in glacial volume. In other words, what does a change in glacial volume of -42.90 km<sup>3</sup>/year mean, and how is this different from a change in glacial volume of 9.84 km<sup>3</sup>/year?</p>
+</section>
+<section id="c.-comparing-files" class="level4">
+<h4 class="anchored" data-anchor-id="c.-comparing-files">c.&nbsp;Comparing files</h4>
 <p>Open up the two data files (<code>glacial_volume_loss_copy.csv</code> and <code>glacial_volume_loss.csv</code>) in Excel (or another program, if you use something different). Look at the files side-by-side.</p>
 <p>In one sentence, explain how the data files are different.</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Before you start the rest of this problem">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -351,7 +422,7 @@ Before you start the rest of this problem
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>On paper, sketch out the axes for the histogram and the timeseries plot. Label the axes, and write down the columns in the data frame you will need to use to make the figures. Draw the bars of the histogram and the points of the timeseries.</p>
 <p>By doing this before you code up your figure, you’ll be able to gain some intuition for what your figure should look like. You can then check your work against what you thought based on your drawing.</p>
@@ -359,9 +430,9 @@ Before you start the rest of this problem
 </div>
 </div>
 </section>
-<section id="b.-create-a-histogram." class="level4">
-<h4 class="anchored" data-anchor-id="b.-create-a-histogram.">b. Create a histogram.</h4>
-<p>Create a histogram of Arctic volume loss (in km<sup>3</sup>/year) using <code>ggplot()</code>. Make sure your figure is <strong>clear and interpretable.</strong> This includes:</p>
+<section id="d.-create-a-histogram." class="level4">
+<h4 class="anchored" data-anchor-id="d.-create-a-histogram.">d.&nbsp;Create a histogram.</h4>
+<p>Create a histogram of Arctic change in glacial volume (in km<sup>3</sup>/year) using <code>ggplot()</code>. Make sure your figure is <strong>clear and interpretable.</strong> This includes:</p>
 <ul>
 <li>labelling the x- and y-axes (with correctly formatted units)</li>
 <li>choosing the correct number of bins using the Rice Rule</li>
@@ -387,17 +458,13 @@ Not sure how to add superscripts in <code>ggplot</code>?
 </div>
 </div>
 </section>
-<section id="c.-interpret-the-values." class="level4">
-<h4 class="anchored" data-anchor-id="c.-interpret-the-values.">c.&nbsp;Interpret the values.</h4>
-<p>In 1-2 sentences, explain the meaning of negative and positive numbers for Arctic glacial volume loss. In other words, what does a volume loss of -42.90 km<sup>3</sup>/year mean, and how is this different from a volume loss of 9.84 km<sup>3</sup>/year?</p>
+<section id="e.-compare-metrics-of-central-tendency." class="level4">
+<h4 class="anchored" data-anchor-id="e.-compare-metrics-of-central-tendency.">e. Compare metrics of central tendency.</h4>
+<p>Calculate mean and median Arctic change in glacial volume. Show the code and its output.</p>
+<p>In 1-2 sentences, explain whether the mean or median is a better metric of central tendency of Arctic glacial volume in this data set. <em>Be specific</em> by comparing the figure you made in part b with the values you calculate here.</p>
 </section>
-<section id="d.-compare-metrics-of-central-tendency." class="level4">
-<h4 class="anchored" data-anchor-id="d.-compare-metrics-of-central-tendency.">d.&nbsp;Compare metrics of central tendency.</h4>
-<p>Calculate mean and median Arctic glacial volume loss. Show the code and its output.</p>
-<p>In 1-2 sentences, explain whether the mean or median is a better metric of central tendency of Arctic glacial volume loss in this data set. <em>Be specific</em> by comparing the figure you made in part b with the values you calculate here.</p>
-</section>
-<section id="e.-create-a-timeseries-plot." class="level4">
-<h4 class="anchored" data-anchor-id="e.-create-a-timeseries-plot.">e. Create a timeseries plot.</h4>
+<section id="f.-create-a-timeseries-plot." class="level4">
+<h4 class="anchored" data-anchor-id="f.-create-a-timeseries-plot.">f.&nbsp;Create a timeseries plot.</h4>
 <p>Create a timeseries plot with points and a line representing cumulative sea level rise through time using <code>ggplot()</code>. Make sure you make your figure <strong>clear and interpretable.</strong> This includes:</p>
 <ul>
 <li>labelling the x- and y-axes (with correctly formatted units)</li>
@@ -408,8 +475,8 @@ Not sure how to add superscripts in <code>ggplot</code>?
 <li>using a different <code>ggplot</code> theme from the default (make sure the theme has actually changed in the output!)</li>
 </ul>
 </section>
-<section id="f.-interpret-the-figure." class="level4">
-<h4 class="anchored" data-anchor-id="f.-interpret-the-figure.">f.&nbsp;Interpret the figure.</h4>
+<section id="g.-interpret-the-figure." class="level4">
+<h4 class="anchored" data-anchor-id="g.-interpret-the-figure.">g. Interpret the figure.</h4>
 <p>In 1-2 sentences, describe general trends in cumulative sea level rise through time. <em>Be specific</em> by using visual components of the figure you created in part e.</p>
 </section>
 </section>
@@ -425,97 +492,38 @@ Not sure how to add superscripts in <code>ggplot</code>?
 </li>
 <li>has to include variables that would be <em>appropriate</em> to share with the class</li>
 </ul>
-<p>For your idea, you should:</p>
-<ol type="a">
-<li>articulate a question</li>
-<li>describe your response variable (i.e.&nbsp;your variable of interest) and its units</li>
-<li>describe a main predictor variable and its units or levels</li>
-<li>describe what variables you should measure or record that indicate the <em>time</em> of the observation (for example: date or time of day)</li>
-<li>describe 4 additional variables you think you should measure or record that could also influence your response variable and <em>what their effects might be</em></li>
-<li>describe what type of data all your variables are with units</li>
-<li>describe the sources of all your variables (e.g.&nbsp;phone step tracker, screen time tracker, self)</li>
-<li>describe when you would take down data for an observation</li>
-<li>design a data sheet with some example data: what are the columns and what are the rows?</li>
-</ol>
-<div class="callout callout-style-default callout-note callout-titled" title="Need an example? Here's An's.">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Need an example? Here’s An’s.
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>Question: Does my time spent on creative activities vary between activity type?<br>
-</li>
-<li>My response variable is length of run, measured in miles.<br>
-</li>
-<li>My main predictor variable is run type (road, trail, or mix).<br>
-</li>
-<li>I would record the date and time of day of each run.<br>
-</li>
-<li></li>
-</ol>
-<ul>
-<li>duration: a longer time period spent running would lead to a longer distance run</li>
-<li>average pace: a faster average pace might lead to a shorter run length because I am running faster but will likely get tired more quickly.</li>
-<li>elevation: elevation would likely influence run length because the higher the elevation gain, the more strenuous the run. However, the run would likely be shorter because I would get tired.</li>
-<li>run location: run location might influence how long I run for; if I run around the neighborhood, I might go for a shorter run than if I was at NCOS or in the front country because there are more places to explore.</li>
-</ul>
-<ol start="6" type="a">
-<li></li>
-</ol>
-<ul>
-<li>date (yyyy-mm-dd): continuous<br>
-</li>
-<li>time of day (hh:mm, 24 hour time): continuous<br>
-</li>
-<li>duration (minutes and seconds, in length of time): continuous<br>
-</li>
-<li>length (miles): continuous<br>
-</li>
-<li>average pace (min/mile): continuous<br>
-</li>
-<li>elevation gain (feet): continuous<br>
-</li>
-<li>type of run (road, trail, mix): categorical<br>
-</li>
-<li>run location (neighborhood, front country, NCOS, other): categorical</li>
-</ul>
-<ol start="7" type="a">
-<li><p>Date, time of day, duration, length, average pace, and elevation are all variables that I could get from Strava (a running tracking app). I would assign type of run and run location myself.</p></li>
-<li><p>I would record my data after every run.</p></li>
-<li><p><a href="../assignments/images/homework-01/example-data-sheet.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../assignments/images/homework-01/example-data-sheet.png" class="img-fluid"></a></p></li>
-</ol>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="Types of predictor variables">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Types of predictor variables
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>You should make sure that you have <em>at least</em> one categorical predictor and one continuous <em>or</em> discrete predictor.</p>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled" title="Using ordinal scales">
-<div class="callout-header d-flex align-content-center">
+<section id="a.-articulate-a-question." class="level4">
+<h4 class="anchored" data-anchor-id="a.-articulate-a-question.">a. Articulate a question.</h4>
+<p>What question are you trying to answer with the dataset you will collect?</p>
+</section>
+<section id="b.-describe-your-response-variable." class="level4">
+<h4 class="anchored" data-anchor-id="b.-describe-your-response-variable.">b. Describe your response variable.</h4>
+<p>This is your main variable of interest. Include its units.</p>
+</section>
+<section id="c.-describe-a-main-predictor-variable." class="level4">
+<h4 class="anchored" data-anchor-id="c.-describe-a-main-predictor-variable.">c.&nbsp;Describe a main predictor variable.</h4>
+<p>This is one variable that could influence your response variable.</p>
+<p>Describe the variable and what <em>kind</em> of variable it is (e.g.&nbsp;continuous, discrete, categorical).</p>
+<p>Include its units or levels.</p>
+</section>
+<section id="d.-describe-4-additional-variables." class="level4">
+<h4 class="anchored" data-anchor-id="d.-describe-4-additional-variables.">d.&nbsp;Describe 4 additional variables.</h4>
+<p>It’s likely that your main predictor variable is not the only variable that could influence your response.</p>
+<p>Describe 4 additional variables you think you should measure or record that could also influence your response variable and <em>what their effects might be</em> on your response variable.</p>
+<p>Describe what <em>kinds</em> of variable these are (e.g.&nbsp;continuous, discrete, categorical).</p>
+<p>Include units or levels.</p>
+<p>Make sure that you have <em>at least</em> one categorical predictor and one continuous <em>or</em> discrete predictor.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Using ordinal scales">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 Using ordinal scales
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Lots of folks like to assign values to “productivity”, “restedness”, etc.</p>
 <p>For example, you could assign a study session some number between 1-5 in terms of productivity, where 1 is not at all productive and 5 is very productive. Alternatively, you might assign character levels “high”, “medium”, and “low” to daily energy level.</p>
@@ -528,26 +536,88 @@ Using ordinal scales
 <p>Usually, this means you will have to determine what defines “productivity”. Is it number of pages you wrote in a paper? Does it mean the number of minutes spent in a word doc or R script? You have to decide what numerical tools you will use to assign a level to each “study session”.</p>
 </div>
 </div>
+</div>
+</section>
+<section id="e.-describe-the-sources-of-all-your-variables." class="level4">
+<h4 class="anchored" data-anchor-id="e.-describe-the-sources-of-all-your-variables.">e. Describe the sources of all your variables.</h4>
+<p>You may use tools to get the information you’re looking for (e.g.&nbsp;phone step tracker, screen time tracker) or record the data yourself.</p>
+<p>Describe the sources of the variables you described in parts b, c, and d (e.g.&nbsp;phone step tracker, screen time tracker, self).</p>
+</section>
+<section id="f.-describe-a-time-variable." class="level4">
+<h4 class="anchored" data-anchor-id="f.-describe-a-time-variable.">f.&nbsp;Describe a time variable.</h4>
+<p>Describe what variables you should measure or record that indicate the <em>time</em> of the observation (e.g.&nbsp;date or time of day).</p>
+</section>
+<section id="g.-describe-when-you-would-record-data." class="level4">
+<h4 class="anchored" data-anchor-id="g.-describe-when-you-would-record-data.">g. Describe when you would record data.</h4>
+<p>Describe when you would actually take down data (e.g.&nbsp;at the end of the day, with every event).</p>
+</section>
+<section id="h.-design-a-data-sheet-with-some-example-data." class="level4">
+<h4 class="anchored" data-anchor-id="h.-design-a-data-sheet-with-some-example-data.">h. Design a data sheet with some example data.</h4>
+<p>Create a data sheet and fill in some imaginary data to demonstrate how your sheet works.</p>
+<p>Be sure that the columns and rows are clearly displayed.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Need an example? Here's An's.">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Need an example? Here’s An’s.
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>Question: Does my time spent on creative activities vary between activity type?<br>
+</li>
+<li>My response variable is length of run, measured in miles.<br>
+</li>
+<li>My main predictor variable is run type (type: categorical, levels: road, trail, or mix).<br>
+</li>
+<li></li>
+</ol>
+<ul>
+<li>duration (type: continuous, units: minutes and seconds): a longer time period spent running would lead to a longer distance run</li>
+<li>average pace (type: continuous, units: minutes/mile): a faster average pace might lead to a shorter run length because I am running faster but will likely get tired more quickly.</li>
+<li>elevation gain (type: continuous, units: feet): elevation would likely influence run length because the higher the elevation gain, the more strenuous the run. However, the run would likely be shorter because I would get tired.</li>
+<li>run location (type: categorical, levels: neighborhood, front country, other): run location might influence how long I run for; if I run around the neighborhood, I might go for a shorter run than if I was at NCOS or in the front country because there are more places to explore.</li>
+</ul>
+<ol start="5" type="a">
+<li><p>Date, time of day, duration, length, average pace, and elevation are all variables that I could get from Strava (a running tracking app). I would assign type of run and run location myself.</p></li>
+<li><p>I would record the date and time of day of each run.</p></li>
+<li><p>I would record my data after every run.</p></li>
+<li><p><a href="../assignments/images/homework-01/example-data-sheet.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../assignments/images/homework-01/example-data-sheet.png" class="img-fluid"></a></p></li>
+</ol>
+</div>
+</div>
+</div>
 <div class="callout callout-style-default callout-note callout-titled" title="When can I start collecting data?">
-<div class="callout-header d-flex align-content-center">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
 When can I start collecting data?
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>You will receive feedback on your ideas after you turn in your assignment. That means that <strong>you should be able to start collecting data by the end of week 4</strong>, if not sooner.</p>
 </div>
 </div>
+</div>
+</section>
 </section>
 <section id="problem-4.-setting-up-statistical-critique" class="level3">
 <h3 class="anchored" data-anchor-id="problem-4.-setting-up-statistical-critique">Problem 4. Setting up statistical critique</h3>
 <p>Throughout the quarter, you’ll engage in a critique of statistical methods for a published paper. Some methods are appropriate for the data and research questions, and some are not. You’ll be the judge.</p>
 <p>For this homework assignment, you will find 3 candidate papers for your critique. Find 3 papers that speak to your interests - the paper could be on human health, plant restoration, agroecology, or more. Anything you might be interested in within the realm of environmental studies is fair game. Not all 3 papers have to be on the same topic.</p>
-<ol type="a">
-<li><p>For each paper, read the Abstract to get a general sense of what the paper is about. Then, read the Methods section, looking for information on statistical analysis. A paper is a good choice if it includes one of these terms (or something similar) in the analysis description:</p>
+<section id="a.-read-paper-abstracts-and-methods." class="level4">
+<h4 class="anchored" data-anchor-id="a.-read-paper-abstracts-and-methods.">a. Read paper abstracts and methods.</h4>
+<p>For each paper you find, read the Abstract to get a general sense of what the paper is about.</p>
+<p>Then, read the Methods section, looking for information on statistical analysis.</p>
+<p>A paper is a good choice if it includes one of these terms (or something similar) in the analysis description:</p>
 <ul>
 <li>t-test<br>
 </li>
@@ -566,11 +636,16 @@ When can I start collecting data?
 <li>Pearson correlation<br>
 </li>
 <li>logistic regression OR binomial model</li>
-</ul></li>
-<li><p>Once you’ve verified that your paper includes at least one of the above listed terms, find the <a href="https://www.doi.org/the-identifier/what-is-a-doi/">digital object identifier (DOI)</a>, which is a unique identifier in the form of a URL for a paper. You will know it is a DOI if it has <strong>doi.org</strong> somewhere in the URL.<br>
-</p></li>
-<li><p>In your homework document, list the papers in <strong>alphabetical order by author last name</strong> with a full citation.</p></li>
-</ol>
+</ul>
+</section>
+<section id="b.-find-the-digital-object-identifier-doi." class="level4">
+<h4 class="anchored" data-anchor-id="b.-find-the-digital-object-identifier-doi.">b. Find the digital object identifier (DOI).</h4>
+<p>A <a href="https://www.doi.org/the-identifier/what-is-a-doi/">digital object identifier (DOI)</a> is something that looks like a URL that leads directly to an “object”, which can be a paper, a poster, or anything else that takes a digital form. It is the most reliable way of referencing a digital source, because all DOIs are unique to a source.</p>
+<p>You will know you’ve found a DOI if it has <strong>doi.org</strong> somewhere in the URL.</p>
+</section>
+<section id="c.-provide-citations-for-your-paper." class="level4">
+<h4 class="anchored" data-anchor-id="c.-provide-citations-for-your-paper.">c.&nbsp;Provide citations for your paper.</h4>
+<p>In your homework document, list the papers in <strong>alphabetical order by author last name</strong> with a full citation.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Why should I know how to write a citation?">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -592,6 +667,7 @@ Why should I know how to write a citation?
 Last name, first name, et al.&nbsp;Year. “Paper title.” <em>Journal title</em> volume:issue. DOI.</p>
 <p>Example:</p>
 <p>Sanford, E., et al.&nbsp;2019. “Widespread shifts in the coastal biota of northern California during the 2014–2016 marine heatwaves.” <em>Scientific Reports</em> 9:4216. <a href="https://doi.org/10.1038/s41598-019-40784-3">https://doi.org/10.1038/s41598-019-40784-3</a>.</p>
+</section>
 </section>
 </section>
 <section id="assignment-checklist" class="level2">
@@ -618,15 +694,18 @@ Last name, first name, et al.&nbsp;Year. “Paper title.” <em>Journal title</e
 <li><label><input type="checkbox">annotated code, its output, and written response to problem 2d</label></li>
 <li><label><input type="checkbox">annotated code and its output for problem 2e</label></li>
 <li><label><input type="checkbox">written response to problem 2f</label></li>
-<li><label><input type="checkbox">written response to problem 3a-i</label></li>
+<li><label><input type="checkbox">written responses to problem 3a-h</label></li>
 <li><label><input type="checkbox">written responses (3 paper citations) for Problem 4c</label></li>
 </ul>
-<p>See the <strong>rubric on Canvas</strong> to see the component breakdown in more detail.</p>
-<p>See the <a href="https://envs-126.github.io/resources/formatting.html">formatting resource</a> to understand how the general formatting component of the rubric will be evaluated.</p>
 <p>Additionally, you should have:</p>
 <ul class="task-list">
-<li><label><input type="checkbox">submitted your <a href="https://docs.google.com/forms/d/e/1FAIpQLScjIbqlNTatolSD_icPkfu35USGux-IpzWq-bMzCebg2L7PZg/viewform?usp=dialog">Generative AI Statement of Use</a> <strong>by Thursday 30 April at 11:59 PM</strong></label></li>
+<li><label><input type="checkbox">submitted your <a href="https://docs.google.com/forms/d/e/1FAIpQLSdRXSnT7yo9Vs3Jq26OglrUDfYtJ3zRlwTwum_PerhySF0XTw/viewform?usp=publish-editor">Generative AI Statement of Use</a> <strong>by Thursday 21 January at 11:59 PM</strong></label></li>
 </ul>
+</section>
+<section id="resources" class="level2">
+<h2 class="anchored" data-anchor-id="resources">Resources</h2>
+<p>See the <strong>rubric on Canvas</strong> to see the component breakdown in more detail.</p>
+<p>See the <a href="https://envs-126.github.io/resources/formatting.html">formatting resource</a> to understand how the general formatting component of the rubric will be evaluated.</p>
 </section>
 <section id="frequently-asked-questions" class="level2">
 <h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
@@ -637,6 +716,7 @@ Last name, first name, et al.&nbsp;Year. “Paper title.” <em>Journal title</e
 <section id="i-dont-know-how-to-insert-an-image-into-a-quarto-document.-how-do-i-do-that" class="level3">
 <h3 class="anchored" data-anchor-id="i-dont-know-how-to-insert-an-image-into-a-quarto-document.-how-do-i-do-that">I don’t know how to insert an image into a Quarto document. How do I do that?</h3>
 <p>Here is a <a href="https://quarto.org/docs/authoring/figures.html">resource for Quarto</a>.</p>
+<p>Render your document to make sure the image shows up the way you would expect!</p>
 
 
 </section>
@@ -1053,7 +1133,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 });
 </script>
 </div> <!-- /content -->
-<script>var lightboxQuarto = GLightbox({"loop":false,"selector":".lightbox","closeEffect":"zoom","openEffect":"zoom","descPosition":"bottom"});
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","loop":false,"openEffect":"zoom","descPosition":"bottom","selector":".lightbox"});
 window.onload = () => {
   lightboxQuarto.on('slide_before_load', (data) => {
     const { slideIndex, slideNode, slideConfig, player, trigger } = data;

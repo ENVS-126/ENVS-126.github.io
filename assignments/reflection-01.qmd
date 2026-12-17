@@ -6,11 +6,20 @@ categories: [reflection]
 
 [Due on Sunday 11 January (Week 1) at 11:59 PM]{style="color: #79ACBD; font-size: 24px;"}
 
+## Objective
+
 In this assignment, you’ll introduce yourself and come up with a plan for what you’d like to get out of the class and roughly outline what you’d like to accomplish over the course of the quarter. You’ll continue visiting the goals you set for yourself in this assignment throughout the quarter, so it’s worth it to be as clear and specific as you can.  
 
-:::{.callout-warning title="Reflect and answer in your own words with your own thoughts!"}
-[Under no circumstances may you use generative AI on reflections. If you need more time, get in touch with An.]{style="color: #DE5943;"}  
-:::
+## Options for completion
+
+You may complete this assignment in one of two ways:
+
+1. **orally** with An by making a 20 minute appointment (via the meeting link on Canvas) or coming to drop in hours before Sunday the 11th
+2. **in written form** by writing your responses and submitting your finished document to Canvas.
+
+If you choose option 1, note that the conversation will be recorded and you will be expected to revisit it to complete reflection 2.
+
+If you choose option 2, remember that [under no circumstances may you use generative AI on reflections. If you need more time, get in touch with An.]{style="color: #DE5943;"}  
 
 ## Components
 

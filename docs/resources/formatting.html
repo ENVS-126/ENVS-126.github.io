@@ -72,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed">
+<body class="floating nav-fixed">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
@@ -109,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+<header id="title-block-header" class="quarto-title-block default toc-left page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
       <h1 class="title">General formatting components</h1>
@@ -133,7 +133,7 @@ ul.task-list li input[type="checkbox"] {
       <div>
       <div class="quarto-title-meta-heading">Modified</div>
       <div class="quarto-title-meta-contents">
-        <p class="date-modified">October 23, 2026</p>
+        <p class="date-modified">December 16, 2026</p>
       </div>
     </div>
       
@@ -142,17 +142,21 @@ ul.task-list li input[type="checkbox"] {
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#annotations" id="toc-annotations" class="nav-link active" data-scroll-target="#annotations">Annotations</a></li>
+  <li><a href="#why-should-i-care-about-these-details" id="toc-why-should-i-care-about-these-details" class="nav-link active" data-scroll-target="#why-should-i-care-about-these-details">Why should I care about these details?</a></li>
+  <li><a href="#code-annotations" id="toc-code-annotations" class="nav-link" data-scroll-target="#code-annotations">Code annotations</a></li>
   <li><a href="#readability" id="toc-readability" class="nav-link" data-scroll-target="#readability">Readability</a></li>
   <li><a href="#double-checking-formatting-components" id="toc-double-checking-formatting-components" class="nav-link" data-scroll-target="#double-checking-formatting-components">Double checking formatting components</a></li>
   </ul>
 </nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     </div>
 <!-- main -->
 <main class="content quarto-banner-title-block" id="quarto-document-content">
@@ -161,9 +165,15 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<section id="annotations" class="level2">
-<h2 class="anchored" data-anchor-id="annotations">Annotations</h2>
-<p>Annotations are crucial components of code. Annotations are the tool for explaining the code in plain language that is more easily interpretable than code itself. Annotations should be abundant throughout your code!</p>
+<section id="why-should-i-care-about-these-details" class="level2">
+<h2 class="anchored" data-anchor-id="why-should-i-care-about-these-details">Why should I care about these details?</h2>
+<p>Much of environmental data science - and data science more broadly in other fields - is centered around communication. This is why one of the learning goals for this class is to develop skills in communicating “about analysis choices, outcomes, and context in written, visual, and oral forms”.</p>
+<p>Without skillful, clear, interpretable communication, your work loses its relevance to other people who would otherwise be able to assess and understand your work.</p>
+<p>In all assignments in this class, you will be evaluated on your ability to ensure the neatness and clarity of your work in code annotations and readability.</p>
+</section>
+<section id="code-annotations" class="level2">
+<h2 class="anchored" data-anchor-id="code-annotations">Code annotations</h2>
+<p>Code annotations are crucial components of code. Annotations are the tool for explaining the code in plain language that is more easily interpretable than code itself. Annotations should be abundant throughout your code!</p>
 <p>You will only receive full marks for annotations if you have meaningful comments for:</p>
 <ul>
 <li>each line of visualization code and/or ggplot geom/theme call (not needed for each argument, though good to have)<br>
@@ -193,7 +203,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="double-checking-formatting-components" class="level2">
 <h2 class="anchored" data-anchor-id="double-checking-formatting-components">Double checking formatting components</h2>
-<p>Team up with someone in the class and <em>trade computers</em>. Look at each others’ homework documents and give each other tips for how to improve the annotations or readability.</p>
+<p><strong>With peers in the class:</strong> Team up with someone and <em>trade computers</em>. Look at each others’ homework documents and give each other tips for how to improve the annotations or readability.</p>
+<p><strong>With any member of the instructional team (An, Henderson, Sami, or Simran):</strong> come with <em>directed</em> questions about your formatting. We will decline requests to double check your assignment’s formatting in its entirety.</p>
 
 
 </section>

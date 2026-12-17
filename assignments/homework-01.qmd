@@ -12,6 +12,10 @@ draft: true
 
 Read these instructions before starting your homework and follow them carefully. See the end of this assignment for a checklist of components that your assignment must have at minimum to qualify for revision/resubmission. Only submit the items in that list, in the order requested.
 
+When you submit your assignment, be sure to submit the [Generative AI Statement of Use](https://docs.google.com/forms/d/e/1FAIpQLSdRXSnT7yo9Vs3Jq26OglrUDfYtJ3zRlwTwum_PerhySF0XTw/viewform?usp=publish-editor). 
+
+[Assignments without a Generative AI Statement of Use submitted in the form will be marked as Missing with no opportunity to revise and resubmit.]{style="color: #DE5943;"} 
+
 ## Part 1. Tasks
 
 :::{.callout-note}
@@ -98,11 +102,29 @@ Express your final answer in _writing_ rounded to one decimal place with the cor
 
 ### Problem 2. Visualizing data
 
-In this problem, you’ll work with data collected by the National Snow and Ice Data Center on glacial mass and sea level rise.  
+In this problem, you’ll work with data collected by the National Snow and Ice Data Center on glacial mass and sea level rise. 
 
-Before you start this problem, read about the data [here](http://dx.doi.org/10.7265/N52N506F). 
+The main page for the dataset is [here](http://dx.doi.org/10.7265/N52N506F). 
 
-#### a. Comparing files
+#### a. Data collection, curation, and cleaning
+
+Most datasets in this database are accompanied by an "occasional paper", which describes the dataset, the methods of collection, and other relevant information about the data. Find the occasional paper [here](/data/assignments/homework-01/OP55_glaciers.pdf).
+
+Answer the following questions in 1-3 sentences in your own words. **Read the relevant sections in the occasional paper before answering these questions.**
+
+:::{.callout-note title="Definitions" collapse="true"}
+For the purposes of this assignment, you can think of **volume change** as being the same as **mass balance**. See section 2.1.3 Definition of annual, and/or net mass balance for details describing why this is the case.
+:::
+
+- From the **Introduction**: what is the link between glaciers and climate?
+- From section **2.2.2 Errors**: the authors describe errors "in theory" and errors "by value". Describe the difference between these two types of errors, giving an example of each.
+- From section **2.6.1 Checking data quality**: the authors describe how they worked to the best of their ability to ensure data accuracy. Choose _one_ of the steps, and describe how this might minimize an error described in section 2.2.2. _Be specific_ with the step and the type of error you are describing.
+
+#### b. Interpret the values.
+
+In 1-2 sentences, interpret the negative and positive numbers for change in glacial volume. In other words, what does a change in glacial volume of -42.90 km^3^/year mean, and how is this different from a change in glacial volume of 9.84 km^3^/year?
+
+#### c. Comparing files
 
 Open up the two data files (`glacial_volume_loss_copy.csv` and `glacial_volume_loss.csv`) in Excel (or another program, if you use something different). Look at the files side-by-side. 
 
@@ -114,9 +136,9 @@ On paper, sketch out the axes for the histogram and the timeseries plot. Label t
 By doing this before you code up your figure, you'll be able to gain some intuition for what your figure should look like. You can then check your work against what you thought based on your drawing.
 :::  
 
-#### b. Create a histogram.
+#### d. Create a histogram.
 
-Create a histogram of Arctic volume loss (in km^3^/year) using `ggplot()`. Make sure your figure is **clear and interpretable.** This includes:
+Create a histogram of Arctic change in glacial volume (in km^3^/year) using `ggplot()`. Make sure your figure is **clear and interpretable.** This includes:
 
 - labelling the x- and y-axes (with correctly formatted units)
 - choosing the correct number of bins using the Rice Rule
@@ -133,17 +155,13 @@ Google! Chances are that anything you want to do in code, someone else has alrea
 There are lots of ways to make superscripts appear nicely in `ggplot` figures - [this is one of them](https://ggplot2.tidyverse.org/articles/faq-axes.html#how-can-i-add-superscripts-and-subscripts-to-axis-labels), explained by the developers of the `ggplot2` package.
 :::
 
-#### c. Interpret the values.
+#### e. Compare metrics of central tendency.
 
-In 1-2 sentences, explain the meaning of negative and positive numbers for Arctic glacial volume loss. In other words, what does a volume loss of -42.90 km^3^/year mean, and how is this different from a volume loss of 9.84 km^3^/year?
+Calculate mean and median Arctic change in glacial volume. Show the code and its output.
 
-#### d. Compare metrics of central tendency.
+In 1-2 sentences, explain whether the mean or median is a better metric of central tendency of Arctic glacial volume in this data set. _Be specific_ by comparing the figure you made in part b with the values you calculate here.
 
-Calculate mean and median Arctic glacial volume loss. Show the code and its output.
-
-In 1-2 sentences, explain whether the mean or median is a better metric of central tendency of Arctic glacial volume loss in this data set. _Be specific_ by comparing the figure you made in part b with the values you calculate here.
-
-#### e. Create a timeseries plot.
+#### f. Create a timeseries plot.
 
 Create a timeseries plot with points and a line representing cumulative sea level rise through time using `ggplot()`. Make sure you make your figure **clear and interpretable.** This includes:
 
@@ -154,7 +172,7 @@ Additionally, improve the aesthetics of the plot from the default settings. This
 - using different colors from the default
 - using a different `ggplot` theme from the default (make sure the theme has actually changed in the output!)
 
-#### f. Interpret the figure.
+#### g. Interpret the figure.
 
 In 1-2 sentences, describe general trends in cumulative sea level rise through time. _Be specific_ by using visual components of the figure you created in part e.
 
@@ -167,54 +185,35 @@ This quarter, you'll collect data from your own life to see how data science con
 - has to be be shaped by a question    
 - has to include variables that would be *appropriate* to share with the class  
 
-For your idea, you should:  
+#### a. Articulate a question.
 
-a. articulate a question
-b. describe your response variable (i.e. your variable of interest) and its units
-c. describe a main predictor variable and its units or levels
-d. describe what variables you should measure or record that indicate the _time_ of the observation (for example: date or time of day)
-e. describe 4 additional variables you think you should measure or record that could also influence your response variable and _what their effects might be_ 
-f. describe what type of data all your variables are with units
-g. describe the sources of all your variables (e.g. phone step tracker, screen time tracker, self)
-h. describe when you would take down data for an observation
-i. design a data sheet with some example data: what are the columns and what are the rows?
+What question are you trying to answer with the dataset you will collect?
 
-:::{.callout-note title="Need an example? Here's An's." collapse="true"}
+#### b. Describe your response variable.
 
-a. Question: Does my time spent on creative activities vary between activity type?    
-b. My response variable is length of run, measured in miles.  
-c. My main predictor variable is run type (road, trail, or mix).  
-d. I would record the date and time of day of each run.  
-e.  
+This is your main variable of interest. Include its units.
 
-- duration: a longer time period spent running would lead to a longer distance run
-- average pace: a faster average pace might lead to a shorter run length because I am running faster but will likely get tired more quickly.
-- elevation: elevation would likely influence run length because the higher the elevation gain, the more strenuous the run. However, the run would likely be shorter because I would get tired.
-- run location: run location might influence how long I run for; if I run around the neighborhood, I might go for a shorter run than if I was at NCOS or in the front country because there are more places to explore.
+#### c. Describe a main predictor variable.
 
-f.  
+This is one variable that could influence your response variable. 
 
-- date (yyyy-mm-dd): continuous  
-- time of day (hh:mm, 24 hour time): continuous  
-- duration (minutes and seconds, in length of time): continuous  
-- length (miles): continuous  
-- average pace (min/mile): continuous  
-- elevation gain (feet): continuous  
-- type of run (road, trail, mix): categorical    
-- run location (neighborhood, front country, NCOS, other): categorical   
+Describe the variable and what _kind_ of variable it is (e.g. continuous, discrete, categorical).
 
-g. Date, time of day, duration, length, average pace, and elevation are all variables that I could get from Strava (a running tracking app). I would assign type of run and run location myself.    
+Include its units or levels. 
 
-h. I would record my data after every run.  
+#### d. Describe 4 additional variables.
 
-i. ![](/assignments/images/homework-01/example-data-sheet.png)
-:::
+It's likely that your main predictor variable is not the only variable that could influence your response. 
 
-:::{.callout-note title="Types of predictor variables"}
-You should make sure that you have _at least_ one categorical predictor and one continuous _or_ discrete predictor.
-:::
+Describe 4 additional variables you think you should measure or record that could also influence your response variable and _what their effects might be_ on your response variable.
 
-:::{.callout-note title="Using ordinal scales"}
+Describe what _kinds_ of variable these are (e.g. continuous, discrete, categorical).
+
+Include units or levels. 
+
+Make sure that you have _at least_ one categorical predictor and one continuous _or_ discrete predictor.
+
+:::{.callout-tip title="Using ordinal scales" collapse="true"}
 Lots of folks like to assign values to "productivity", "restedness", etc.  
 
 For example, you could assign a study session some number between 1-5 in terms of productivity, where 1 is not at all productive and 5 is very productive. Alternatively, you might assign character levels "high", "medium", and "low" to daily energy level.  
@@ -227,7 +226,50 @@ If you plan on using a scale defined by numbers or characters, you need to clear
 Usually, this means you will have to determine what defines "productivity". Is it number of pages you wrote in a paper? Does it mean the number of minutes spent in a word doc or R script? You have to decide what numerical tools you will use to assign a level to each "study session".
 :::
 
-:::{.callout-note title="When can I start collecting data?"}
+#### e. Describe the sources of all your variables.
+
+You may use tools to get the information you're looking for (e.g. phone step tracker, screen time tracker) or record the data yourself. 
+
+Describe the sources of the variables you described in parts b, c, and d (e.g. phone step tracker, screen time tracker, self).
+
+#### f. Describe a time variable.
+
+Describe what variables you should measure or record that indicate the _time_ of the observation (e.g. date or time of day).
+
+#### g. Describe when you would record data.
+
+Describe when you would actually take down data (e.g. at the end of the day, with every event).
+
+#### h. Design a data sheet with some example data.
+
+Create a data sheet and fill in some imaginary data to demonstrate how your sheet works. 
+
+Be sure that the columns and rows are clearly displayed.
+
+:::{.callout-note title="Need an example? Here's An's." collapse="true"}
+
+a. Question: Does my time spent on creative activities vary between activity type?    
+b. My response variable is length of run, measured in miles.  
+c. My main predictor variable is run type (type: categorical, levels: road, trail, or mix).  
+d.  
+
+- duration (type: continuous, units: minutes and seconds): a longer time period spent running would lead to a longer distance run
+- average pace (type: continuous, units: minutes/mile): a faster average pace might lead to a shorter run length because I am running faster but will likely get tired more quickly.
+- elevation gain (type: continuous, units: feet): elevation would likely influence run length because the higher the elevation gain, the more strenuous the run. However, the run would likely be shorter because I would get tired.
+- run location (type: categorical, levels: neighborhood, front country, other): run location might influence how long I run for; if I run around the neighborhood, I might go for a shorter run than if I was at NCOS or in the front country because there are more places to explore.
+
+e. Date, time of day, duration, length, average pace, and elevation are all variables that I could get from Strava (a running tracking app). I would assign type of run and run location myself.  
+
+f. I would record the date and time of day of each run.  
+
+g. I would record my data after every run.  
+
+h. ![](/assignments/images/homework-01/example-data-sheet.png)
+:::
+
+
+
+:::{.callout-note title="When can I start collecting data?" collapse="true"}
 You will receive feedback on your ideas after you turn in your assignment. That means that **you should be able to start collecting data by the end of week 4**, if not sooner.
 :::
 
@@ -237,20 +279,33 @@ Throughout the quarter, you’ll engage in a critique of statistical methods for
 
 For this homework assignment, you will find 3 candidate papers for your critique. Find 3 papers that speak to your interests - the paper could be on human health, plant restoration, agroecology, or more. Anything you might be interested in within the realm of environmental studies is fair game. Not all 3 papers have to be on the same topic.  
 
-a. For each paper, read the Abstract to get a general sense of what the paper is about. Then, read the Methods section, looking for information on statistical analysis. A paper is a good choice if it includes one of these terms (or something similar) in the analysis description:  
+#### a. Read paper abstracts and methods. 
 
-    - t-test  
-    - Analysis of variance (ANOVA)  
-    - Mann-Whitney U  
-    - Kruskal-Wallis  
-    - Wilcoxon rank sum  
-    - Linear model or linear regression  
-    - Spearman correlation  
-    - Pearson correlation  
-    - logistic regression OR binomial model
-    
-b. Once you’ve verified that your paper includes at least one of the above listed terms, find the [digital object identifier (DOI)](https://www.doi.org/the-identifier/what-is-a-doi/), which is a unique identifier in the form of a URL for a paper. You will know it is a DOI if it has **doi.org** somewhere in the URL.  
-c. In your homework document, list the papers in **alphabetical order by author last name** with a full citation.
+For each paper you find, read the Abstract to get a general sense of what the paper is about. 
+
+Then, read the Methods section, looking for information on statistical analysis. 
+
+A paper is a good choice if it includes one of these terms (or something similar) in the analysis description:  
+
+- t-test  
+- Analysis of variance (ANOVA)  
+- Mann-Whitney U  
+- Kruskal-Wallis  
+- Wilcoxon rank sum  
+- Linear model or linear regression  
+- Spearman correlation  
+- Pearson correlation  
+- logistic regression OR binomial model
+
+#### b. Find the digital object identifier (DOI).
+
+A [digital object identifier (DOI)](https://www.doi.org/the-identifier/what-is-a-doi/) is something that looks like a URL that leads directly to an "object", which can be a paper, a poster, or anything else that takes a digital form. It is the most reliable way of referencing a digital source, because all DOIs are unique to a source.
+
+You will know you've found a DOI if it has **doi.org** somewhere in the URL.  
+
+#### c. Provide citations for your paper.
+
+In your homework document, list the papers in **alphabetical order by author last name** with a full citation.
 
 :::{.callout-note title="Why should I know how to write a citation?" collapse="true"}
 Engaging with scientific literature means that you should know how to find a paper, book, article, or other source of information _and_ know what information about that item you need to identify it. You can think of all the information in a citation as metadata, or information about that source of information. 
@@ -287,16 +342,18 @@ To qualify for revision, your assignment must include:
 - [ ] annotated code, its output, and written response to problem 2d
 - [ ] annotated code and its output for problem 2e
 - [ ] written response to problem 2f
-- [ ] written response to problem 3a-i
+- [ ] written responses to problem 3a-h
 - [ ] written responses (3 paper citations) for Problem 4c
+
+Additionally, you should have:  
+
+- [ ] submitted your [Generative AI Statement of Use](https://docs.google.com/forms/d/e/1FAIpQLSdRXSnT7yo9Vs3Jq26OglrUDfYtJ3zRlwTwum_PerhySF0XTw/viewform?usp=publish-editor) **by Thursday 21 January at 11:59 PM** 
+
+## Resources
 
 See the **rubric on Canvas** to see the component breakdown in more detail.
 
 See the [formatting resource](https://envs-126.github.io/resources/formatting.html) to understand how the general formatting component of the rubric will be evaluated.
-
-Additionally, you should have:  
-
-- [ ] submitted your [Generative AI Statement of Use](https://docs.google.com/forms/d/e/1FAIpQLScjIbqlNTatolSD_icPkfu35USGux-IpzWq-bMzCebg2L7PZg/viewform?usp=dialog) **by Thursday 30 April at 11:59 PM**  
 
 ## Frequently Asked Questions
 
@@ -306,4 +363,6 @@ Run `quarto install tinytex` in the Terminal (the tab _next_ to the Console in R
 
 ### I don't know how to insert an image into a Quarto document. How do I do that?
 
-Here is a [resource for Quarto](https://quarto.org/docs/authoring/figures.html).  
+Here is a [resource for Quarto](https://quarto.org/docs/authoring/figures.html). 
+
+Render your document to make sure the image shows up the way you would expect!

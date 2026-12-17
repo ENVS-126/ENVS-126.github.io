@@ -14,3 +14,10 @@ published-title: "Due date"
 
 # showing a modified date
 date-modified: last-modified
+
+# table of contents
+format:
+  html:
+    toc: true
+    toc-depth: 5
+    toc-location: left
