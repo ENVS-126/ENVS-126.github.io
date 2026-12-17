@@ -92,20 +92,33 @@ Calculate the metric of your choice, showing your annotated code and its output.
 
 Express your final answer in _writing_ rounded to one decimal place with the correct units. 
 
-### Problem 2. Urchin gonad weights
+### Problem 2. California sheephead (_Semicossyphus pulcher_) biomass
 
-The red sea urchin (_Mesocentrotus franciscanus_) fishery is a major part of California's fishing economy. Red sea urchins are prized for their gonads, which are a delicacy. However, there is variation amongst individuals based on, amongst many variables, their diet.
+**edit this** California sheephead are fish (google what they look like!). Marine protected areas lead to increases in fish biomass, typically.
 
-In this problem, you will visualize and analyze data to answer the question: **does consumption of nutrient-enriched seaweed lead to increases in urchin gonad weight?** 
+In this problem, you will visualize and analyze data to answer the question: **how does California sheephead biomass differ between fished and reserve areas?**
 
-#### a. Clean the data
+:::{.callout-note title="Real-life inspiration" collapse="true"}
+The inspiration for this problem comes from a paper written by researchers affiliated with UCSB and Moss Landing Marine Laboratories. The full citation is:
 
-Create a new object called `urchins_clean` to clean and wrangle the data. In no particular order:    
+Selden, Rebecca L. et al. "Protection of large predators in a marine reserve alters size-dependent prey mortality." _Proceedings of the Royal Society B_ 284:1847. [https://doi.org/10.1098/rspb.2016.1936](https://doi.org/10.1098/rspb.2016.1936).
+:::
+
+#### a. Describe the data
+
+In 1-2 sentences each, describe:
+
+- what kind of variable biomass is, with units
+- what kind of variable area type is, with levels
+
+#### b. Clean the data
+
+Create a new object called `biomass_clean` to clean and wrangle the data. In no particular order:    
 
 - clean the column names so that only lower case letters and underscores are used
-- remove all missing values for gonad weight using `drop_na()`
-- change the `c` and `n` designations to be full words (`c` should be `Control` and `n` should be `Nutrient-enriched`)
-- select columns such that the only columns present in the data frame are 1) a column with the experimental treatment and 2) the weight of urchin gonads in grams
+- remove all missing values for biomass using `drop_na()`
+- change the `f` and `r` designations to be full words (`f` should be `Fished` and `r` should be `Reserve`)
+- select columns such that the only columns present in the data frame are 1) a column with the area type and 2) sheephead biomass in grams fish per 60 m^2^
 
 Once you are done with your cleaning and wrangling, display 10 random rows from the data frame using `slice_sample()`.  
 
@@ -121,15 +134,15 @@ If you are piping `slice_sample()` into your cleaning and wrangling code, you ar
 Use `slice_sample()` to _display_ rows, as in: show 10 random rows from `urchins_clean`, but use the entire `urchins_clean` data frame for downstream visualization and analyses.
 :::  
 
-#### b. Summarize the data
+#### c. Summarize the data
 
-Create a new object called `urchins_summary` to calculate the following values for both experimental treatments: mean gonad weight, the number of observations, and the standard deviation.  
+Create a new object called `biomass_summary` to calculate the following values for both area types: mean biomass, the number of observations, and the standard deviation.  
 
-Display the `urchins_summary` data frame.  
+Display the `biomass_summary` data frame.  
 
-#### c. Create a plot
+#### d. Create a plot
 
-Visualize mean urchin gonad weight and standard deviation, along with the underlying data (i.e. the raw observations) jittered horizontally (not vertically). Use an approach from class. 
+Visualize mean sheephead biomass and standard deviation, along with the underlying data (i.e. the raw observations) jittered horizontally (but not vertically). Use an approach from class. 
 
 Make sure your figure is **clear and interpretable.** This includes:
 
@@ -142,31 +155,33 @@ Additionally, improve the aesthetics of the plot from the default settings. This
 - using different colors from the default
 - using a different `ggplot` theme from the default (make sure the theme has actually changed in the output!)
 
-#### d. Write a hypothesis.
+#### e. Write a hypothesis
 
-In one sentence, write your hypotheses to answer the question: **does consumption of nutrient-enriched seaweed lead to increases in urchin gonad weight?** in _statistical terms_. Make sure you have a _null_ and _alternative_ hypothesis.  
+In one sentence, write your hypotheses to answer the question: **how does California sheephead biomass differ between fished and reserve areas?** in _statistical terms_. 
 
-#### e. Visual checks of normality
+Make sure you have a _null_ and _alternative_ hypothesis.  
 
-Using the `urchins_clean` object, make a QQ plot. 
+#### f. Visual checks of normality
 
-Make sure there are two panels for each treatment. 
+Using the `biomass_clean` object, make a QQ plot. 
+
+Show all your code. Make sure there are two panels for each treatment. 
 
 You do not need to label the x and y-axes.  
 
-#### f. Make a decision about normality
+#### g. Make a decision about normality
 
-In one sentence, describe whether the variable of interest is normally distributed or not. 
+In one sentence, describe whether the response variable is normally distributed or not. 
 
 _Be specific_ by using visual components (e.g. shape) of the QQ plot you made to justify your characterization of the variable.  
 
-#### g. Checks for equal variance
+#### h. Checks for equal variance
 
 Check your variances with both a "gut check" and a statistical check. 
 
 Show your annotated code and output.  
 
-#### h. Code an analysis
+#### i. Code an analysis
 
 Do a t-test using `t.test()`. Show your annotated code and output.     
 
@@ -174,7 +189,7 @@ Do a t-test using `t.test()`. Show your annotated code and output.
 Double check your arguments to make sure you’re running the right test.
 :::
 
-#### i. Explain your reasoning
+#### j. Explain your reasoning
 
 In one sentence each, describe:  
 
@@ -183,24 +198,24 @@ In one sentence each, describe:
 - How you evaluated homogeneity of variance
 - What t-test you decided to do based on your assessment of variance
 
-#### j. Calculate an effect size
+#### k. Calculate an effect size
 
 Calculate the appropriate effect size. 
 
 Show your annotated code and output.
 
-#### k. Communicate about your results
+#### l. Communicate about your results
 
 Describe the results in 1-2 full sentences _in your own words_. 
 
 In your statistical summary, make sure to information about:  
 
-    - the sample size and sample means
-    - how you did your analysis
-    - all that went into making your decision about your hypothesis
-    - the effect size
+- the sample size and sample means
+- how you did your analysis
+- all that went into making your decision about your hypothesis
+- the effect size
     
-Round any numbers with decimals to two decimal points as needed. 
+Round any numbers with decimals to one decimal point as needed. 
     
 :::{.callout-tip title="Do _not_ simply list each component!" collapse=true}
 You will be graded on how you synthesize information and the logic with which you integrate statistical components with interpretation. See lecture notes for an example of how to summarize the results of a statistical test.
@@ -320,17 +335,18 @@ for problem 1:
 
 for problem 2:
 
-- [ ] annotated code and output for part a
+- [ ] written response for part a
 - [ ] annotated code and output for part b
 - [ ] annotated code and output for part c
-- [ ] written response for part d
-- [ ] annotated code and output for part e
-- [ ] written response for part f
-- [ ] annotated code and output for part g
+- [ ] annotated code and output for part d
+- [ ] written response for part e
+- [ ] annotated code and output for part f
+- [ ] written response for part g
 - [ ] annotated code and output for part h
-- [ ] written response for part i
-- [ ] annotated code and output for part j
-- [ ] written response for part k
+- [ ] annotated code and output for part i
+- [ ] written response for part j
+- [ ] annotated code and output for part k
+- [ ] written response for part l
 
 for problem 3:  
 
@@ -345,7 +361,9 @@ for problem 4:
 
 Additionally, you should have:  
 
-- [ ] submitted your [Generative AI Statement of Use](https://docs.google.com/forms/d/e/1FAIpQLScjIbqlNTatolSD_icPkfu35USGux-IpzWq-bMzCebg2L7PZg/viewform?usp=dialog) **by Thursday 30 April at 11:59 PM**  
+- [ ] submitted your [Generative AI Statement of Use](https://docs.google.com/forms/d/e/1FAIpQLSdRXSnT7yo9Vs3Jq26OglrUDfYtJ3zRlwTwum_PerhySF0XTw/viewform?usp=publish-editor) **by Thursday 4 February at 11:59 PM** 
+
+## Resources
 
 See the **rubric on Canvas** to see the component breakdown in more detail.
 
