@@ -3,12 +3,14 @@
     "listing": "/resources.html",
     "items": [
       "/resources/formatting.html",
-      "/resources/genAI.html"
+      "/resources/genAI.html",
+      "/resources/virtual-machine.html"
     ]
   },
   {
     "listing": "/assignments.html",
     "items": [
+      "/assignments/getting-set-up.html",
       "/assignments/reflection-01.html",
       "/assignments/problem-set-01.html"
     ]
